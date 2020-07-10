@@ -17,3 +17,20 @@ IMPORTED_LINK_INTERFACE_LANGUAGES_DEBUG "CXX"
 We might automate this altering in the future.
 
 This error only appears when having Ginkgo installed as a static library with CUDA, for shared libraries or when not having CUDA, the error should not occur.
+
+## Linking Error when compiling
+
+### Arch Linux linking error with g++10
+On Arch Linux (and potentially other operating systems), using the latest (and default) g++ (at the time of writing, `g++ (GCC) 10.1.0`)
+leads to linking errors like:
+```
+/usr/bin/ld: third_party/gtest/build/googlemock/gtest/./libgtestd.a(gtest-all.cc.o): in function `testing::Message::Message()':
+ginkgo_github/build/debug/third_party/gtest/src/googletest/src/gtest.cc:979: undefined reference to `std::__cxx11::basic_stringstream<char, std::char_traits<char>, std::allocator<char> >::basic_stringstream()'
+```
+This can happen when compiling Ginkgo with tests or also when compiling it with the example `custom-matrix-format`.
+The reason for failing is that part of the CUDA tests and the one examples are compiled with CUDA, using an older g++ version than 10,
+which have linking problems with the shared core library, which is compiled with version 10.
+
+The fix for this error is using `g++-8` as the C++ compiler. This can be done by using the system variable `export CXX="g++-8"` or by
+setting the CMake variable `CMAKE_CXX_COMPILER="g++-8"`.
+That way, the CUDA host-code compiler is compatible with the compiler used for the CPU code for Ginkgo.
