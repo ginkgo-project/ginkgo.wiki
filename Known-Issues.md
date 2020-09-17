@@ -37,4 +37,4 @@ That way, the CUDA host-code compiler is compatible with the compiler used for t
 
 ## CMake 3.12.0-rc1 ~ 3.12.3 compilation hangs when building `.cu` file
 If you are using this CMake version, please try to update to CMake 3.12.4 which fixes this problem. The issue arises when compiling `.cu` files linking the Ginkgo library and `cmake_device_link.o` object file. The non working versions of CMake links the versioned Ginkgo library with a `-Xnvlink` parameter, in the form of `-Xnvlink ../../../omp/libginkgo_omp.so.1.3.0`. `nvcc` mistakenly interprets the Ginkgo library as a static library in this case, which makes the compiler hang. 
-For more information, see the [related CMake fix in CMake 3.12.4](../../../omp/libginkgo_omp.so.1.3.0) and the [related Ginkgo issue](https://github.com/ginkgo-project/ginkgo/issues/638).
+For more information, see the [related CMake fix in CMake 3.12.4](https://gitlab.kitware.com/cmake/cmake/-/merge_requests/2536) and the [related Ginkgo issue](https://github.com/ginkgo-project/ginkgo/issues/638).
