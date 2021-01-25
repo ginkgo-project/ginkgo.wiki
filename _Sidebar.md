@@ -30,3 +30,5 @@
 [Documentation](https://ginkgo-project.github.io/ginkgo/doc/develop)  
 
 [Contribute](./Developers-Homepage)  
+
+[Known Issues](./Known-Issues)  
