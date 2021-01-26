@@ -62,8 +62,8 @@ enable_if_t<!is_complex_s<T>::value> func() {}
 // Work in MSVC
 ```
 ### Gtest `using T = ...` in testing class issue on MSVC
-We found the issue in gtest v1.10.x (commit 6a7ed316a5cdc07b6d26362c90770787513822d4).  
-The issue may be solved in the future gtest.  
-If the testing class inheriting from `::testing::Test` uses `using T = ...;`, MSVC will be confused and throw `error C2039: ... is not a member of ...`.  
+We found an issue in gtest v1.10.x (commit 6a7ed316a5cdc07b6d26362c90770787513822d4). The issue may be solved in future gtest versions.
+  
+If the testing class inheriting from `::testing::Test` uses `using T = ...;` in its class definition, MSVC will be confused and throw `error C2039: ... is not a member of ...`.  
 To avoid it, do not use any `using T = ...;` in the class.  
-Note. `using T = ...;` is fine in the test function.  
+Note: `using T = ...;` is fine in the test function.  
