@@ -134,7 +134,7 @@ int main() {
 }
 ```
 
-In this example the `max` template is instantiated first by substituting the
+In this example, the `max` template is instantiated first by substituting the
 parameter `T` with `int` (denoted by `T/int`), and then by substituting `T`
 with `float` (`T/float`). The compiler will generate a separate _implicit
 specialization_ of a function called `max` from the template `max` for each
@@ -336,7 +336,7 @@ Template parameters are not limited to types. Available kinds of arguments are:
 - pointers
 
 For example, a type template representing a fixed-size array which provides a
-richer interface than the nativelly supported C array can be created by using a
+richer interface than the natively supported C array can be created by using a
 type template parameter representing the type of elements stored in the array,
 and an integer template parameter representing the size of the array:
 
@@ -390,7 +390,7 @@ int main() {
 Default template parameters
 ---------------------------
 
-Similarly to functions parameters, template parameters can also have default
+Similar to function parameters, template parameters can also have default
 arguments, which are used if an argument is not supplied for that parameter.
 Default arguments are set by adding an equal sign after the parameter
 identifier, followed by the default argument. Unlike default function
@@ -405,7 +405,7 @@ However, most of the time, the resource will be a dynamically allocated object,
 which should be freed using the `delete` keyword.  Thus, it makes sense to use
 a deleter that will call `delete` by default, and only require the user to
 specify the deleter in case special logic is required when deleting the object.
-Bellow is a simple implementation of such a resource manager template called
+Below is a simple implementation of such a resource manager template called
 `unique_ptr`, and how it can be used to manage a dynamically allocated integer,
 memory allocated using `malloc`, or a C-style file opened via `fopen`.
 
@@ -490,7 +490,7 @@ static_assert(is_same<decltype(y), const int&>::value);
 ```
 
 An important property of `decltype` is that the expression used as its argument
-creates an _unevaluated context_. This means that the expression passed as
+creates an _un-evaluated context_. This means that the expression passed as
 argument is never evaluated; only the type of the expression is computed. As a
 result, functions and operators used in the expression do not have to be
 defined, but only declared. Additionally, if a function is only used within
@@ -521,7 +521,7 @@ Unfortunately, compiling the above code will result in an error since
 parameters `t`, `u` and `v` are used before they are declared.
 However, the types `T`, `U` and `V` are available. Thus, a possible solution
 is to create temporary variables of those types in the argument to `decltype`
-(they will not be evaluated as this is an _unevaluated context_):
+(they will not be evaluated as this is an _un-evaluated context_):
 
 __\[[try it](https://godbolt.org/g/zLDGUs)\]__
 ```c++
@@ -545,7 +545,7 @@ template <typename T>
 T& declval();
 ```
 
-Since `declval` will only be used in an unevaluated context, there is no need
+Since `declval` will only be used in an un-evaluated context, there is no need
 to provide its implementation, which automatically solves problem 1), as now
 constructors do not have to be called. Furthermore, 2) is also solved, since
 the return type is `T&`, `declval<T>()` will be an lvalue to `T`, and if an
