@@ -16,7 +16,7 @@ Utilities used for testing
 
 In this tutorial we will often want to verify if the compiler generated the
 correct code. Thus, we have to test something at compile time, as opposed to
-runtime. The basic facility C++ provides to do that is the `static_assert`
+runtime. The basic facility that C++ provides to do that is the `static_assert`
 keyword, which breaks the compilation if the (compile-time) expression
 passed to it evaluates to false, and does nothing if it evaluates to true.
 For example:
