@@ -9,10 +9,10 @@
 Add `fill_array(std::shared_ptr<const DefaultExecutor> exec, ValueType * data, size_type num_entries, ValueType val)`.
 Each kernel function used in core needs the ginkgo executor as the first input argument such that Ginkgo can use it to dispatch the kernel to different implementation on different modules. The `DefaultExecutor` will be correct executor (`<module>Executor`) in corresponding namespace (`gko::kernels::<module>`)
 we will use
-- [core/components/fill_array.hpp](#core/components/fill_array.hpp)
-- [core/base/array.cpp](#core/base/array.cpp): Note. The kernel functions are not limited to one specfic core file.
-- [core/device_hooks/common_kernels.inc.cpp](#core/device_hooks/common_kernels.inc.cpp)
-- [\<module\>/components/fill_array.suffix](#\<module\>/components/fill_array.suffix)
+- [core/components/fill_array.hpp](#corecomponentsfill_arrayhpp)
+- [core/base/array.cpp](#corebasearraycpp): Note. The kernel functions are not limited to one specfic core file.
+- [core/device_hooks/common_kernels.inc.cpp](#coredevice_hookscommon_kernelsinccpp)
+- [\<module\>/components/fill_array.suffix](#modulecomponentsfill_arraysuffix)
 
 
 ### [core/components/fill_array.hpp](../blob/master/core/components/fill_array.hpp)
