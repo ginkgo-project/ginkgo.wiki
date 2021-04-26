@@ -43,7 +43,7 @@ namespace module {
 ```
 GKO_REGISTER_OPERATION(fill_array, components::fill_array);
 ```
-`GKO_REGISTER_OPERATION(name, actual kernel)` will give the `executor->run(name(arguments))` in this core.
+`GKO_REGISTER_OPERATION(name, actual kernel)` will give the `executor->run(make_name(arguments))` in this core.
 
 Note. Need to instantiate all core functions itself or the corresponding class.
 We only instantiate `Array<type>::fill` function here, but we can also instantiate the class to instantiate all member(core) function of the class like [core/matrix/coo.cpp](../blob/master/core/matrix/coo.cpp)
