@@ -67,3 +67,7 @@ We found an issue in gtest v1.10.x (commit 6a7ed316a5cdc07b6d26362c9077078751382
 If the testing class inheriting from `::testing::Test` uses `using T = ...;` in its class definition, MSVC will be confused and throw `error C2039: ... is not a member of ...`.  
 To avoid it, do not use any `using T = ...;` in the class.  
 Note: `using T = ...;` is fine in the test function.  
+### MSVC C++ Compiler 14.29.30037 gives error `expected expected a "("` with CUDA 11.2 (or all CUDA 11)
+C++ Compiler 14.29.30037 shipped from Visual Studio 16.10 can not compile the code with CUDA 11.
+Please use the previous version or newer one.  
+The detail of issue: https://developercommunity.visualstudio.com/t/MSVC-C142930037-with-CUDA-112-occur/1437930
