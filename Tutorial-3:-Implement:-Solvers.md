@@ -10,7 +10,7 @@ The CG solver
 
 In case you are not familiar with the conjugate gradient method, you can read up on it [here](https://en.wikipedia.org/wiki/Conjugate_gradient_method).
 
-In Ginkgo, to set up a cg solver, we first have to create a solver factory. That is done by 
+In Ginkgo, to set up a CG solver, we first have to create a solver factory. That is done by 
 
 ```c++
     auto solver_factory = cg::build()
@@ -24,8 +24,8 @@ In Ginkgo, to set up a cg solver, we first have to create a solver factory. That
 ```
 
 Here, we configure our solver to run on our `exec` executor and to have two stopping criteria.
-The first stopping criteria asks the solver to stop after as many iterations as we have discretization points. 
-The second criteria asks the solver to stop when the residual norm has reduced by a factor of 1e-6 from the initial residual. It should be noted that the solver stops when either one of these criteria is satisfied.
+The first stopping criterion asks the solver to stop after as many iterations as we have discretization points. 
+The second criterion asks the solver to stop when the residual norm has reduced by a factor of 1e-6 from the initial residual. It should be noted that the solver stops when either one of these criteria is satisfied.
 
 We notice again that we need to pass the `exec` executor to all these settings: 
 if we had used
@@ -67,7 +67,7 @@ Once the solver factory is generated, we can create an actual solver instance by
 ```
     
 
-To finally solve our system we have to give the solver ownership of our right hand side and solution vector for the time it is working. This is done with `gko::lend(vector)`. To apply the solver to these vectors, we just call `apply`:
+To finally solve our system we have to give the solver ownership of our right-hand side and solution vector for the time it is working. This is done with `gko::lend(vector)`. To apply the solver to these vectors, we just call `apply`:
 
 ```c++
     // Solve system
