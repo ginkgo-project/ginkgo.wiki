@@ -3,22 +3,12 @@ Previous: [Building a 2D Poisson Solver](./Tutorial:-Building-a-2D-Poisson-Solve
 Objectives
 ----------
 
-In this tutorial we will guide you though the installation process of Ginkgo. We will explain what software you need to install Ginkgo, how to build Ginkgo, run its unit tests, install it in a system folder, and finally run the examples shipped with it.
+In this tutorial, we will guide you through the installation process of Ginkgo. We will explain what software you need to install Ginkgo, how to build Ginkgo, run its unit tests, install it in a system folder, and finally run the examples shipped with it.
 
 Prerequisites
 -------------
 
-In order to install Ginkgo, you need to meet the following requirements:
-
-### Linux and Mac OS 
-
-For the Ginkgo core library you need to have [_cmake 3.9_](https://cmake.org/install/) (or newer) installed as well as a C++11 compliant compiler, either [_gcc 5.3+, 6.3+, 7.3+, 8.1+_](https://gcc.gnu.org/install/index.html), [_clang 3.9+_](https://clang.llvm.org/get_started.html) or [_Apple LLVM 8.0+_](https://developer.apple.com/library/archive/documentation/CompilerTools/Conceptual/LLVMCompilerOverview/index.html)
-
-If you want to use the Ginkgo CUDA module, you need to have _CUDA 9.0_ or newer installed. For information on how to install CUDA and on possible host compiler restrictions imposed by your version of CUDA, please see the [CUDA installation guide for Linux](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) or the [CUDA installation guide for Mac Os X](https://docs.nvidia.com/cuda/cuda-installation-guide-mac-os-x/index.html).
-
-### Windows
-
-Windows is currently not supported, but we are working on porting the library there. 
+The detailed prerequisites are available in your Ginkgo version of choice's [`README.md`](https://github.com/ginkgo-project/ginkgo/blob/develop/README.md) and [`INSTALL.md`](https://github.com/ginkgo-project/ginkgo/blob/develop/INSTALL.md). In this tutorial, we assume that the develop version is used and we explain some common use cases of the Ginkgo library.
 
 Building ginkgo
 ---------------
@@ -61,7 +51,7 @@ cmake -G "Unix Makefiles" [OPTIONS] .. && make
 
 where you can replace `[OPTIONS]` with the desired cmake options. 
 To build the reference version of all of the kernels in Ginkgo, use `-DGINKGO_BUILD_REFERENCE={ON,OFF}` (default is `ON`). 
-The reference kernels are not optimized for performance, they serve as as correctnesss-check for the algorithms, and are guaranteed to compute the correct result. 
+The reference kernels are not optimized for performance, they serve as a correctness-check for the algorithms, and are guaranteed to compute the correct result. 
 If your platform supports OpenMP and you want to use optimized OpenMP kernels, use `-DGINKGO_BUILD_OMP={ON,OFF}` (default is `OFF`).
 Similarly, if your platform supports CUDA (i.e. has a CUDA-capable accelerator) 
 and you want to use CUDA kernels, use `-DGINKGO_BUILD_CUDA={ON,OFF}` (default is `OFF`).
@@ -102,7 +92,7 @@ cd Debug/
 make test
 ```
 
-You will see tests for the Reference, OpenMP and CUDA implementations of all the routines in Ginkgo, depending on which build options you have chosen.
+You will see tests for the Reference, OpenMP, and CUDA implementations of all the routines in Ginkgo, depending on which build options you have chosen.
 
 Installation
 ------------
