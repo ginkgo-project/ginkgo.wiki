@@ -8,9 +8,9 @@ This tutorial will show you how to get basic performance measurements of your so
 Measuring Performance
 ---------------------
 
-As we have seen in the previous example, solving a system of equations consists of mainly two steps. The first one is the setup, where you create the `solver_factory` and `generate` the solver from the factory. The second step consists of the actual application of the solver to one or more right hand side vectors. The `apply` here is an operator application, which in the case of a solver is solving the system with the given right hand sides to get the solution.
+As we have seen in the previous example, solving a system of equations consists of mainly two steps. The first one is the setup, where you create the `solver_factory` and `generate` the solver from the factory. The second step consists of the actual application of the solver to one or more right-hand side vectors. The `apply` here is an operator application, which in the case of a solver is solving the system with the given right-hand sides to get the solution.
 
-Hence, in most cases, you will be generating the solver once, and using multiple "applies" to solve your right hand sides. Nevertheless, to be complete you should measure the performance of both the generate step and the apply step to understand your performance.
+Hence, in most cases, you will be generating the solver once and using multiple "applies" to solve your right-hand sides. Nevertheless, to be complete you should measure the performance of both the generate step and the apply step to understand your performance.
 
 To measure the run-times of your solver you can use `std::chrono`. Consider the following snippet where we use the same CG solver as from the previous tutorial.
 
@@ -57,7 +57,7 @@ int main(){
     
 }
 ```
-You can see mainly three blocks. The first blocks sets up the solver with the criteria and parameters with the preconditioner if required, the second block measures the performance of the generation of the solver itself from the factory. This generate step involves the initialization of the variables and also involves the generation of the preconditioner if needed from the system matrix, A. The final block measures the performance of the apply step of the solver, which as discussed in the previous Tutorial actually solves the system.
+You can see mainly three blocks. The first block sets up the solver with the criteria and parameters with the preconditioner if required, the second block measures the performance of the generation of the solver itself from the factory. This generate step involves the initialization of the variables and also involves the generation of the preconditioner if needed from the system matrix, A. The final block measures the performance of the apply step of the solver, which as discussed in the previous Tutorial actually solves the system.
 
 Some notes
 ----------
