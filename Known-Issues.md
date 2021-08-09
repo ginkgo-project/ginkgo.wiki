@@ -1,5 +1,5 @@
 ## Atomic operations for custom value types
-When using custom value types with Ginkgo (non default ones), due to atomic operations not supporting custom value types, there may be some execution problems with some kernels. For more details, see [issue 65](https://github.com/ginkgo-project/ginkgo/issues/65).
+When using custom value types with Ginkgo (non-default ones), due to atomic operations not supporting custom value types, there may be some execution problems with some kernels. For more details, see [issue 65](https://github.com/ginkgo-project/ginkgo/issues/65).
 
 ## Using an installed static library of Ginkgo with CUDA
 
@@ -29,15 +29,11 @@ ginkgo_github/build/debug/third_party/gtest/src/googletest/src/gtest.cc:979: und
 ```
 This can happen when compiling Ginkgo with tests or also when compiling it with the example `custom-matrix-format`.
 The reason for failing is that part of the CUDA tests and the one examples are compiled with CUDA, using an older g++ version than 10,
-which have linking problems with the shared core library, which is compiled with version 10.
+which has linking problems with the shared core library, which is compiled with version 10.
 
 The fix for this error is using `g++-8` as the C++ compiler. This can be done by using the system variable `export CXX="g++-8"` or by
 setting the CMake variable `CMAKE_CXX_COMPILER="g++-8"`.
 That way, the CUDA host-code compiler is compatible with the compiler used for the CPU code for Ginkgo.
-
-## CMake 3.12.0-rc1 ~ 3.12.3 compilation hangs when building `.cu` file
-If you are using this CMake version, please try to update to CMake 3.12.4 which fixes this problem. The issue arises when compiling `.cu` files linking the Ginkgo library and `cmake_device_link.o` object file. The non working versions of CMake links the versioned Ginkgo library with a `-Xnvlink` parameter, in the form of `-Xnvlink ../../../omp/libginkgo_omp.so.1.3.0`. `nvcc` mistakenly interprets the Ginkgo library as a static library in this case, which makes the compiler hang. 
-For more information, see the [related CMake fix in CMake 3.12.4](https://gitlab.kitware.com/cmake/cmake/-/merge_requests/2536) and the [related Ginkgo issue](https://github.com/ginkgo-project/ginkgo/issues/638).
 
 ## Windows related issue
 ### MSVC unreconginzed SFINAE when using constexpr function to handle struct member
@@ -69,5 +65,9 @@ To avoid it, do not use any `using T = ...;` in the class.
 Note: `using T = ...;` is fine in the test function.  
 ### MSVC C++ Compiler 14.29.30037 gives error `expected expected a "("` with CUDA 11.2 (or all CUDA 11)
 C++ Compiler 14.29.30037 shipped from Visual Studio 16.10 can not compile the code with CUDA 11.
-Please use the previous version or newer one.  
+Please use the previous version or the newer one.  
 The detail of issue: https://developercommunity.visualstudio.com/t/MSVC-C142930037-with-CUDA-112-occur/1437930
+
+## IDR failures on the DPC++ executor
+
+In the IDR solver, there is a chance of NaN arising in the `step_1` and `compute_omega` functions. To the best of our knowledge, we have tracked this down to the GEMM implementation of the MKL. Until the issue is fixed in the MKL, this issue will keep appearing.
