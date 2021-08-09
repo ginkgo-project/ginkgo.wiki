@@ -70,4 +70,4 @@ The detail of issue: https://developercommunity.visualstudio.com/t/MSVC-C1429300
 
 ## IDR failures on the DPC++ executor
 
-In the IDR solver, there is a chance of NaN arising in the `step_1` and `compute_omega` functions. To the best of our knowledge, we have tracked this down to the GEMM implementation of the MKL. Until the issue is fixed in the MKL, such errors might appear frequently.
+In the IDR solver, there is a chance of NaN arising before the `step_1` and `compute_omega` functions. To the best of our knowledge, we have tracked this down to the MKL GEMM implementation on GPU. Until the issue is fixed in the MKL, such errors might appear frequently.
