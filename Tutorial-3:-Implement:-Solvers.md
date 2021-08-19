@@ -13,6 +13,7 @@ In case you are not familiar with the conjugate gradient method, you can read up
 In Ginkgo, to set up a CG solver, we first have to create a solver factory. That is done by 
 
 ```c++
+    using cg = gko::solver::Cg<>;
     auto solver_factory = cg::build()
                               .with_criteria(gko::stop::Iteration::build()
                                                  .with_max_iters(discretization_points)
