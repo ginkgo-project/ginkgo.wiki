@@ -67,7 +67,3 @@ Note: `using T = ...;` is fine in the test function.
 C++ Compiler 14.29.30037 shipped from Visual Studio 16.10 can not compile the code with CUDA 11.
 Please use the previous version or the newer one.  
 The detail of issue: https://developercommunity.visualstudio.com/t/MSVC-C142930037-with-CUDA-112-occur/1437930
-
-## IDR failures on the DPC++ executor
-
-In the IDR solver, there is a chance of NaN arising before the `step_1` and `compute_omega` functions. To the best of our knowledge, we have tracked this down to the MKL GEMM implementation on GPU. Until the issue is fixed in the MKL, such errors might appear frequently.
