@@ -211,6 +211,24 @@ pointer<int> x, y;  // both x and y are pointers
 
 For this reason, __always__ declare each variable on a separate line, with its own _type-specifier_.
 
+
+Writing kernels and rules of thumb for kernel signatures
+--------------------------------------------------------
+
+Kernels are internal implementation details that are not exposed to the user, so any changes are not necessarily interface breaking.
+The kernel signatures should follow these general rules:
+ 
+1. Parameters where appropriate should take plain pointers and length of the data. This allows us to re-use the kernel call again in other 
+places where necessary without wrapping the data into objects.
+2. You cannot call a core function which calls another kernel from within a kernel. This violates the circular dependency rules. To resolve this, see if it is possible to call that kernel directly in your kernel. 
+3. If the kernel you want to call does not take plain pointers to data but takes objects and classes (like Array), you can:
+     a. Rewrite the kernel: if it only has a few parameters so that it takes a plain pointer(s) + size.
+     b. Wrap your data in the object (Array) and pass the object to that kernel.
+4. Avoid writing Array getters to get around this, for classes as that can break internal assumptions and allow resizing, changing executors etc. 
+5. If there is a device kernel that you can re-use, then see if it possible to move the device kernel to a common file, if not with some code duplication, you can copy the kernel to your file.
+6. See if you can move the operations that the kernel does to the core and hence can call the kernel from the core instead of calling it from the kernel.
+
+
 CMake coding style
 ------------------
 
