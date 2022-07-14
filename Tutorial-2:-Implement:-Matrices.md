@@ -61,7 +61,7 @@ int main(int argc, char *argv[])
 
     const auto exec = gko::ReferenceExecutor::create();
 
-    auto matrix = mtx::create(exec, gko::dim<2>(discretization_points));
+    auto matrix = gko::share(mtx::create(exec, gko::dim<2>(discretization_points)));
 }
 ```
 It is important to pass the executor to the matrix creation function. This becomes obvious when considering that passing a Cuda executor results in the matrix being created on the CUDA-capable GPU.
