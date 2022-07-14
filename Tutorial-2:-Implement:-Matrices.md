@@ -115,7 +115,7 @@ int main(int argc, char *argv[])
 .
 .
 .
-    auto matrix = mtx::create((exec), gko::dim<2>(discretization_points));
+    auto matrix = gko::share(mtx::create((exec), gko::dim<2>(discretization_points)));
     
     generate_stencil_matrix(gko::lend(matrix));
 }
