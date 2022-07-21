@@ -27,7 +27,7 @@
 *   [Stopping Criterions](./Concepts:-Stopping-Criterions)
 *   [Executors](./Concepts:-Executors)
 
-[Documentation](https://ginkgo-project.github.io/ginkgo/doc/develop)  
+[Documentation](https://ginkgo-project.github.io/ginkgo-generated-documentation/doc/develop)  
 
 [Contribute](./Developers-Homepage)  
 
