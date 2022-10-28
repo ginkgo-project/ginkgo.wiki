@@ -20,7 +20,7 @@ In [Scott Meyers' article](https://accu.org/var/uploads/journals/Overload111.pdf
 A very simple and schematic way to view rvalues is an additional tool to standard references allowing pointer exchange through the reference system. `std::move(x)` converts its argument to an rvalue, and perfect forwarding (i.e. `std::forward<X>(a)` is really about returning the proper reference to what `a` actually is (rvalue or lvalue).
 
 ### Debugging
-If you are using GDB or an IDE debugger built on top of GDB, Ginkgo provides a pretty-printer for the most commonly used storage structure `gko:array` to inspect its contents, as long as they are stored in CPU memory.
+If you are using GDB or an IDE debugger built on top of GDB, Ginkgo provides a pretty-printer for the most commonly used storage structure `gko::array` to inspect its contents, as long as they are stored in CPU memory.
 
 To load these pretty-printers, execute `source <ginkgo-path>/dev_tools/scripts/gdb-ginkgo.py` in the GDB shell or  put the line into your `~/.gdbinit` file to be loaded by default.
 
