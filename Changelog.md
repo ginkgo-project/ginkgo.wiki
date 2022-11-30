@@ -6,6 +6,15 @@ commits. For a comprehensive list, use the following command:
 git log --first-parent
 ```
 
+## Unreleased
+
+### Interface Changes
+
+### Deprecations
+
+### Added Features
+
+### Fixes
 
 ## Version 1.5.0
 
