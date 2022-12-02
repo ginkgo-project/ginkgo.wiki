@@ -13,6 +13,7 @@ git log --first-parent
 ### Deprecations
 
 ### Added Features
++ Example that uses Kokkos to assemble the matrix [#1216](https://github.com/ginkgo-project/ginkgo/pull/1216)
 
 ### Fixes
 + Fix OpenMPI Version Checker [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
