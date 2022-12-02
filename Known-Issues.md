@@ -1,3 +1,6 @@
+## Performance degrade with `GINKGO_BUILD_HWLOC=on`.
+With hwloc enabled, some applications integrating Ginkgo seem to have a very significant slowdown in performance. For this reason, if you observe lower performance than expected, please try to build Ginkgo with `GINKGO_BUILD_HWLOC=off`.
+
 ## Atomic operations for custom value types
 When using custom value types with Ginkgo (non-default ones), due to atomic operations not supporting custom value types, there may be some execution problems with some kernels. For more details, see [issue 65](https://github.com/ginkgo-project/ginkgo/issues/65).
 
