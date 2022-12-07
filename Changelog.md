@@ -18,6 +18,7 @@ git log --first-parent
 
 ### Fixes
 + Fix OpenMPI Version Checker [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
++ Fix missing thrust headers creating compilation issues [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
 
 ## Version 1.5.0
 
