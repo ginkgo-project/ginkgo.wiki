@@ -22,6 +22,9 @@ git log --first-parent
 + Fix missing Thrust headers creating compilation issues with ROCm 5.4.0 [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
 + Fix hwloc related slowdown in MPI applications [#1230](https://github.com/ginkgo-project/ginkgo/pull/1230)
 
+### Removed
++ Remove our own gitlab status update [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
+
 ## Version 1.5.0
 
 The Ginkgo team is proud to announce the new Ginkgo minor release 1.5.0. This release brings many important new features such as:
