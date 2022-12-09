@@ -15,12 +15,12 @@ git log --first-parent
 ### Added Features
 + Enabled Gmres solver for distributed matrices and vectors [#1201](https://github.com/ginkgo-project/ginkgo/pull/1201)
 + Example that uses Kokkos to assemble the matrix [#1216](https://github.com/ginkgo-project/ginkgo/pull/1216)
-+ Delete our own gitlab status update because gitlab support it [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
++ Symbolic LU factorization allowing the `gko::experimental::factorization::Lu` and `gko::experimental::solver::Direct` classes to be used for matrices with non-symmetric sparsity pattern [#1210](https://github.com/ginkgo-project/ginkgo/pull/1210)
 
 ### Fixes
-+ Fix OpenMPI Version Checker [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
-+ Fix missing thrust headers creating compilation issues [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
-+ Fix hwloc related slowdown [#1230](https://github.com/ginkgo-project/ginkgo/pull/1230)
++ Fix OpenMPI version check [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
++ Fix missing Thrust headers creating compilation issues with ROCm 5.4.0 [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
++ Fix hwloc related slowdown in MPI applications [#1230](https://github.com/ginkgo-project/ginkgo/pull/1230)
 
 ## Version 1.5.0
 
