@@ -15,6 +15,7 @@ git log --first-parent
 ### Added Features
 + Enabled Gmres solver for distributed matrices and vectors [#1201](https://github.com/ginkgo-project/ginkgo/pull/1201)
 + Example that uses Kokkos to assemble the matrix [#1216](https://github.com/ginkgo-project/ginkgo/pull/1216)
++ Delete our own gitlab status update because gitlab support it [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
 
 ### Fixes
 + Fix OpenMPI Version Checker [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
