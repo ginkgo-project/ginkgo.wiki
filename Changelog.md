@@ -19,9 +19,9 @@ git log --first-parent
 
 ### Fixes
 + Fix OpenMPI version check [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
-+ Fix missing Thrust headers creating compilation issues with ROCm 5.4.0 [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
 + Fix hwloc related slowdown in MPI applications [#1230](https://github.com/ginkgo-project/ginkgo/pull/1230)
-+ Fix uses of CUDA 12 deprecated functionality [#1235](https://github.com/ginkgo-project/ginkgo/pull/1235)
++ Fix build failures with ROCm 5.4 due to missing Thrust includes [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
++ Fix build failures with CUDA 12 due to deprecated functionality [#1235](https://github.com/ginkgo-project/ginkgo/pull/1235)
 
 ### Removed
 + Remove our own gitlab status update [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
