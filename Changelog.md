@@ -9,6 +9,7 @@ git log --first-parent
 ## Unreleased
 
 ### Interface Changes
++ Due to internal changes, `ConcreteExecutor::run` will now always throw if the corresponding module for the `ConcreteExecutor` is not build [#1234](https://github.com/ginkgo-project/ginkgo/pull/1234)
 
 ### Deprecations
 
