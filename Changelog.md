@@ -24,6 +24,7 @@ git log --first-parent
 + Enables using generated stencil matrices (5-pt, 7-pt, 9-pt, and 27-pt) for benchmarks [#1204](https://github.com/ginkgo-project/ginkgo/pull/1204)
 + Added distributed benchmarks (multi-vector blas, spmv, solver) [#1204](https://github.com/ginkgo-project/ginkgo/pull/1204)
 + Added benchmarks for CSR sorting and lookup [#1219](https://github.com/ginkgo-project/ginkgo/pull/1219)
++ Added timer for MPI benchmarks that reporst the longest time [#1217](https://github.com/ginkgo-project/ginkgo/pull/1217)
 
 ### Fixes
 + Fix OpenMPI version check [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
