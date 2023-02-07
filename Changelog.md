@@ -30,6 +30,7 @@ git log --first-parent
 + Fix OpenMPI version check [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
 + Fix hwloc related slowdown in MPI applications [#1230](https://github.com/ginkgo-project/ginkgo/pull/1230)
 + Fix hwloc version detection [#1266](https://github.com/ginkgo-project/ginkgo/pull/1266)
++ Fix PAPI detection is non-implicit include directories [#1268](https://github.com/ginkgo-project/ginkgo/pull/1268)
 + Fix build failures with ROCm 5.4 due to missing Thrust includes [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
 + Fix build failures with CUDA 12 due to deprecated functionality [#1235](https://github.com/ginkgo-project/ginkgo/pull/1235)
 + Fix runtime failures for one-sided MPI wrapper functions observed on some OpenMPI versions [#1249](https://github.com/ginkgo-project/ginkgo/pull/1249)
