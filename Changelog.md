@@ -14,6 +14,7 @@ git log --first-parent
 ### Deprecations
 
 ### Added Features
++ Flexible Gmres solver [#1244](https://github.com/ginkgo-project/ginkgo/pull/1244)
 + Enabled Gmres solver for distributed matrices and vectors [#1201](https://github.com/ginkgo-project/ginkgo/pull/1201)
 + Example that uses Kokkos to assemble the matrix [#1216](https://github.com/ginkgo-project/ginkgo/pull/1216)
 + Symbolic LU factorization allowing the `gko::experimental::factorization::Lu` and `gko::experimental::solver::Direct` classes to be used for matrices with non-symmetric sparsity pattern [#1210](https://github.com/ginkgo-project/ginkgo/pull/1210)
