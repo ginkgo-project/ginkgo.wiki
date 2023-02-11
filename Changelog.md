@@ -38,6 +38,7 @@ git log --first-parent
 + Fix build failures with ROCm 5.4 due to missing Thrust includes [#1214](https://github.com/ginkgo-project/ginkgo/pull/1214)
 + Fix build failures with CUDA 12 due to deprecated functionality [#1235](https://github.com/ginkgo-project/ginkgo/pull/1235)
 + Fix runtime failures for one-sided MPI wrapper functions observed on some OpenMPI versions [#1249](https://github.com/ginkgo-project/ginkgo/pull/1249)
++ Fix incorrect read for skew-symmetric MatrixMarket files with zero diagonal entries [#1272](https://github.com/ginkgo-project/ginkgo/pull/1272)
 
 ### CI-related
 + Remove our own gitlab status update [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
