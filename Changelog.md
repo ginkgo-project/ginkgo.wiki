@@ -28,6 +28,9 @@ git log --first-parent
 + Added benchmarks for CSR sorting and lookup [#1219](https://github.com/ginkgo-project/ginkgo/pull/1219)
 + Added timer for MPI benchmarks that reports the longest time [#1217](https://github.com/ginkgo-project/ginkgo/pull/1217)
 
+### Improvements
++ Improve naming of kernel operations for loggers [#1277](https://github.com/ginkgo-project/ginkgo/pull/1277)
+
 ### Fixes
 + Fix the wrong type and pass real-number value with device_type to devices [#1253](https://github.com/ginkgo-project/ginkgo/pull/1253)
 + Fix OpenMPI version check [#1200](https://github.com/ginkgo-project/ginkgo/pull/1200)
