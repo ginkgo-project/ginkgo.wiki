@@ -46,6 +46,7 @@ git log --first-parent
 ### CI-related
 + Remove our own gitlab status update [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
 + Add wiki check [#1218](https://github.com/ginkgo-project/ginkgo/pull/1218)
++ Remove Cygwin pipeline [#1283](https://github.com/ginkgo-project/ginkgo/pull/1283)
 
 ## Version 1.5.0
 
