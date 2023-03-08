@@ -28,6 +28,7 @@ git log --first-parent
 + Added distributed benchmarks (multi-vector blas, spmv, solver) [#1204](https://github.com/ginkgo-project/ginkgo/pull/1204)
 + Added benchmarks for CSR sorting and lookup [#1219](https://github.com/ginkgo-project/ginkgo/pull/1219)
 + Added timer for MPI benchmarks that reports the longest time [#1217](https://github.com/ginkgo-project/ginkgo/pull/1217)
++ Added support for non-default streams in CUDA and HIP executors [#1236](https://github.com/ginkgo-project/ginkgo/pull/1236)
 
 ### Improvements
 + Improve naming of kernel operations for loggers [#1277](https://github.com/ginkgo-project/ginkgo/pull/1277)
