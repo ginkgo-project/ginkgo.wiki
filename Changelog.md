@@ -34,6 +34,7 @@ git log --first-parent
 + Added timer for MPI benchmarks that reports the longest time [#1217](https://github.com/ginkgo-project/ginkgo/pull/1217)
 + Added support for non-default streams in CUDA and HIP executors [#1236](https://github.com/ginkgo-project/ginkgo/pull/1236)
 + Added different timer statistical method for output [#1294](https://github.com/ginkgo-project/ginkgo/pull/1294)
++ Added METIS integration for nested dissection reordering [#1296](https://github.com/ginkgo-project/ginkgo/pull/1296)
 
 ### Improvements
 + Improve naming of kernel operations for loggers [#1277](https://github.com/ginkgo-project/ginkgo/pull/1277)
