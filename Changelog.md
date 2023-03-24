@@ -8,6 +8,9 @@ git log --first-parent
 
 ## Unreleased
 
+### Version Support Changes
++ ROCm 4.0+ -> 4.5+ after [#1303](https://github.com/ginkgo-project/ginkgo/pull/1303)
+
 ### Interface Changes
 + Due to internal changes, `ConcreteExecutor::run` will now always throw if the corresponding module for the `ConcreteExecutor` is not build [#1234](https://github.com/ginkgo-project/ginkgo/pull/1234)
 + Changes the constructor of `experimental::distributed::Vector` to only accept local vectors as `std::unique_ptr` [#1284](https://github.com/ginkgo-project/ginkgo/pull/1284)
