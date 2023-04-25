@@ -15,6 +15,7 @@ git log --first-parent
 + Due to internal changes, `ConcreteExecutor::run` will now always throw if the corresponding module for the `ConcreteExecutor` is not build [#1234](https://github.com/ginkgo-project/ginkgo/pull/1234)
 + Changes the constructor of `experimental::distributed::Vector` to only accept local vectors as `std::unique_ptr` [#1284](https://github.com/ginkgo-project/ginkgo/pull/1284)
 + Changes some default parameter for the `solver::MultiGrid`. In particular, the smoother default to on iteration of `Ir` with `Jacobi` preconditioner, and the coarse grid solver uses the new direct solver with LU factorization. [#1291](https://github.com/ginkgo-project/ginkgo/pull/1291)
++ Adds a more expresive callback to the `iteration_complete` event and deprecates the old ones. [#1288](https://github.com/ginkgo-project/ginkgo/pull/1288)
 
 ### Deprecations
 
