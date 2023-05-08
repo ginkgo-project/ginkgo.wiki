@@ -39,6 +39,7 @@ git log --first-parent
 + Added support for non-default streams in CUDA and HIP executors [#1236](https://github.com/ginkgo-project/ginkgo/pull/1236)
 + Added different timer statistical method for output [#1294](https://github.com/ginkgo-project/ginkgo/pull/1294)
 + Added METIS integration for nested dissection reordering [#1296](https://github.com/ginkgo-project/ginkgo/pull/1296)
++ Added Csr mixed spmv support [#1319](https://github.com/ginkgo-project/ginkgo/pull/1319)
 
 ### Improvements
 + Improve naming of kernel operations for loggers [#1277](https://github.com/ginkgo-project/ginkgo/pull/1277)
