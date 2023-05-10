@@ -14,10 +14,12 @@ git log --first-parent
 ### Interface Changes
 + Due to internal changes, `ConcreteExecutor::run` will now always throw if the corresponding module for the `ConcreteExecutor` is not build [#1234](https://github.com/ginkgo-project/ginkgo/pull/1234)
 + Changes the constructor of `experimental::distributed::Vector` to only accept local vectors as `std::unique_ptr` [#1284](https://github.com/ginkgo-project/ginkgo/pull/1284)
-+ Changes some default parameter for the `solver::MultiGrid`. In particular, the smoother default to on iteration of `Ir` with `Jacobi` preconditioner, and the coarse grid solver uses the new direct solver with LU factorization. [#1291](https://github.com/ginkgo-project/ginkgo/pull/1291)
-+ Adds a more expresive callback to the `iteration_complete` event and deprecates the old ones. [#1288](https://github.com/ginkgo-project/ginkgo/pull/1288)
++ Changes some default parameter for the `solver::MultiGrid`. In particular, the smoother default to on iteration of `Ir` with `Jacobi` preconditioner, and the coarse grid solver uses the new direct solver with LU factorization. [#1291](https://github.com/ginkgo-project/ginkgo/pull/1291) [#1327](https://github.com/ginkgo-project/ginkgo/pull/1327)
++ Adds a more expresive callback to the `iteration_complete` event and deprecates the old ones. [#1288](https://github.com/ginkgo-project/ginkgo/pull/1288) [#1327](https://github.com/ginkgo-project/ginkgo/pull/1327)
 
 ### Deprecations
+
++ Deprecated less expressive `iteration_complete` event. Users are advised to now implement the function `void iteration_complete(const LinOp* solver, const LinOp* b, const LinOp* x, const size_type& it, const LinOp* r, const LinOp* tau, const LinOp* implicit_tau_sq, const array<stopping_status>* status, bool stopped)` [#1288](https://github.com/ginkgo-project/ginkgo/pull/1288)
 
 ### Added Features
 + Add a distributed Schwarz preconditioner. [#1248](https://github.com/ginkgo-project/ginkgo/pull/1248)
@@ -67,6 +69,7 @@ git log --first-parent
 + Fix the additional residual check in IR [#1307](https://github.com/ginkgo-project/ginkgo/pull/1307)
 + Fix the cuSPARSE CSR SpMM issue on single strided vector when SM >= 70 and cuda >= 11.6 [#1322](https://github.com/ginkgo-project/ginkgo/pull/1322)
 + Fix the stencil matrix creation for benchmarking [#1305](https://github.com/ginkgo-project/ginkgo/pull/1305)
++ Fix Isai generation for large sparsity powers [#1327](https://github.com/ginkgo-project/ginkgo/pull/1327)
 
 ### CI-related
 + Remove our own gitlab status update [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
