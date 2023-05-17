@@ -42,6 +42,7 @@ git log --first-parent
 + Added different timer statistical method for output [#1294](https://github.com/ginkgo-project/ginkgo/pull/1294)
 + Added METIS integration for nested dissection reordering [#1296](https://github.com/ginkgo-project/ginkgo/pull/1296)
 + Added Csr mixed spmv support [#1319](https://github.com/ginkgo-project/ginkgo/pull/1319)
++ Added `with_loggers` function to all `Factory` parameters [#1337](https://github.com/ginkgo-project/ginkgo/pull/1337)
 
 ### Improvements
 + Improve naming of kernel operations for loggers [#1277](https://github.com/ginkgo-project/ginkgo/pull/1277)
