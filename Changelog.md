@@ -73,6 +73,7 @@ git log --first-parent
 + Fix the cuSPARSE CSR SpMM issue on single strided vector when SM >= 70 and cuda >= 11.6 [#1322](https://github.com/ginkgo-project/ginkgo/pull/1322)
 + Fix the stencil matrix creation for benchmarking [#1305](https://github.com/ginkgo-project/ginkgo/pull/1305)
 + Fix Isai generation for large sparsity powers [#1327](https://github.com/ginkgo-project/ginkgo/pull/1327)
++ Fix Ginkgo compilation and test with NVHPC >= 22.7 [#1331](https://github.com/ginkgo-project/ginkgo/pull/1331)
 
 ### CI-related
 + Remove our own gitlab status update [#1231](https://github.com/ginkgo-project/ginkgo/pull/1231)
