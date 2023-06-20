@@ -8,6 +8,18 @@ git log --first-parent
 
 ## Unreleased
 
+### Version support changes
+
+### Interface changes
+
+### Deprecations
+
+### Added features
+
+### Improvements
+
+### Fixes
+
 ## Version 1.6.0
 
 The Ginkgo team is proud to announce the new Ginkgo minor release 1.6.0. This release brings new features such as:
