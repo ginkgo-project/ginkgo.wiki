@@ -17,6 +17,7 @@ git log --first-parent
 ### Added features
 
 + Sorting kernels for SparsityCsr on all backends [#1343](https://github.com/ginkgo-project/ginkgo/pull/1343)
++ Reordering algorithms in sparse_blas benchmark [#1354](https://github.com/ginkgo-project/ginkgo/pull/1354)
 
 ### Improvements
 
