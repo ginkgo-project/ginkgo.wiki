@@ -24,7 +24,7 @@ git log --first-parent
 
 ### Fixes
 
-+ Fixed an over-allocation for OpenMP reductions [#1369](https://github.com/ginkgo-project/ginkgo/pull/1369)
++ Fix an over-allocation for OpenMP reductions [#1369](https://github.com/ginkgo-project/ginkgo/pull/1369)
 
 ## Version 1.6.0
 
