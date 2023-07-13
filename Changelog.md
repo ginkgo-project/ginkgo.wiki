@@ -25,6 +25,7 @@ git log --first-parent
 ### Fixes
 
 + Fix an over-allocation for OpenMP reductions [#1369](https://github.com/ginkgo-project/ginkgo/pull/1369)
++ Fix DPCPP's common-kernel reduction for empty input sizes [#1362](https://github.com/ginkgo-project/ginkgo/pull/1362)
 
 ## Version 1.6.0
 
