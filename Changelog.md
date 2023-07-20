@@ -20,6 +20,7 @@ git log --first-parent
 + Reordering algorithms in sparse_blas benchmark [#1354](https://github.com/ginkgo-project/ginkgo/pull/1354)
 + All backends can be built simultaneously [#1333](https://github.com/ginkgo-project/ginkgo/pull/1333)
 + DPCPP kernels for Partition [#1034](https://github.com/ginkgo-project/ginkgo/pull/1034)
++ Allocator interface for CPU and CUDA/HIP executors [#1315](https://github.com/ginkgo-project/ginkgo/pull/1315)
 
 ### Improvements
 
