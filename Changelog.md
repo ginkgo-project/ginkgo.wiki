@@ -26,6 +26,8 @@ git log --first-parent
 
 ### Improvements
 
++ Significantly improve Cholesky factorization performance [#1366](https://github.com/ginkgo-project/ginkgo/pull/1366)
+
 ### Fixes
 
 + Fix an over-allocation for OpenMP reductions [#1369](https://github.com/ginkgo-project/ginkgo/pull/1369)
