@@ -28,6 +28,7 @@ git log --first-parent
 ### Improvements
 
 + Significantly improve Cholesky factorization performance [#1366](https://github.com/ginkgo-project/ginkgo/pull/1366)
++ Improve parallel build performance [#1378](https://github.com/ginkgo-project/ginkgo/pull/1378)
 
 ### Fixes
 
