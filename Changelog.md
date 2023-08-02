@@ -23,6 +23,7 @@ git log --first-parent
 + All backends can be built simultaneously [#1333](https://github.com/ginkgo-project/ginkgo/pull/1333)
 + DPCPP kernels for Partition [#1034](https://github.com/ginkgo-project/ginkgo/pull/1034)
 + Allocator interface for CPU and CUDA/HIP executors [#1315](https://github.com/ginkgo-project/ginkgo/pull/1315)
++ Emits a CMake warning in downstream projects that use different compilers than the installed Ginkgo [#1372](https://github.com/ginkgo-project/ginkgo/pull/1372)
 
 ### Improvements
 
