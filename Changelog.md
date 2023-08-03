@@ -24,6 +24,7 @@ git log --first-parent
 + DPCPP kernels for Partition [#1034](https://github.com/ginkgo-project/ginkgo/pull/1034)
 + Allocator interface for CPU and CUDA/HIP executors [#1315](https://github.com/ginkgo-project/ginkgo/pull/1315)
 + Emits a CMake warning in downstream projects that use different compilers than the installed Ginkgo [#1372](https://github.com/ginkgo-project/ginkgo/pull/1372)
++ Adds a batch::MultiVector class that enables operations such as dot, norm, scale on batched vectors [#1371](https://github.com/ginkgo-project/ginkgo/pull/1371)
 
 ### Improvements
 
