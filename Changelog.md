@@ -28,6 +28,8 @@ git log --first-parent
 + Allocator interface for CPU and CUDA/HIP executors [#1315](https://github.com/ginkgo-project/ginkgo/pull/1315)
 + Emits a CMake warning in downstream projects that use different compilers than the installed Ginkgo [#1372](https://github.com/ginkgo-project/ginkgo/pull/1372)
 + Adds a batch::MultiVector class that enables operations such as dot, norm, scale on batched vectors [#1371](https://github.com/ginkgo-project/ginkgo/pull/1371)
++ CPU, CUDA and HIP executors gained an `Allocator` parameter allowing integration with application allocators [#1315](https://github.com/ginkgo-project/ginkgo/pull/1315)
++ Benchmarks gained an `-allocator` parameter to specify device allocators [#1385](https://github.com/ginkgo-project/ginkgo/pull/1385)
 
 ### Improvements
 
