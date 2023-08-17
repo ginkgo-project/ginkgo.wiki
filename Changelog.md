@@ -30,6 +30,7 @@ git log --first-parent
 + Adds a batch::MultiVector class that enables operations such as dot, norm, scale on batched vectors [#1371](https://github.com/ginkgo-project/ginkgo/pull/1371)
 + CPU, CUDA and HIP executors gained an `Allocator` parameter allowing integration with application allocators [#1315](https://github.com/ginkgo-project/ginkgo/pull/1315)
 + Benchmarks gained an `-allocator` parameter to specify device allocators [#1385](https://github.com/ginkgo-project/ginkgo/pull/1385)
++ Benchmarks gained an `-input_matrix` parameter that initializes the input JSON based on the filename [#1387](https://github.com/ginkgo-project/ginkgo/pull/1387)
 
 ### Improvements
 
