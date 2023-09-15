@@ -37,6 +37,7 @@ git log --first-parent
 
 + Significantly improve Cholesky factorization performance [#1366](https://github.com/ginkgo-project/ginkgo/pull/1366)
 + Improve parallel build performance [#1378](https://github.com/ginkgo-project/ginkgo/pull/1378)
++ Allow parallel test execution using CTest resources [#1373](https://github.com/ginkgo-project/ginkgo/pull/1373)
 
 ### Fixes
 
