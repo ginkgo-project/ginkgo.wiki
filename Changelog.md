@@ -23,6 +23,7 @@ git log --first-parent
 
 ### Added features
 
++ Adds a batch::BatchLinOp class that forms a base class for batched linear operators such as batched matrix formats, solver and preconditioners [#1379](https://github.com/ginkgo-project/ginkgo/pull/1379)
 + Sorting kernels for SparsityCsr on all backends [#1343](https://github.com/ginkgo-project/ginkgo/pull/1343)
 + Reordering algorithms in sparse_blas benchmark [#1354](https://github.com/ginkgo-project/ginkgo/pull/1354)
 + All backends can be built simultaneously [#1333](https://github.com/ginkgo-project/ginkgo/pull/1333)
