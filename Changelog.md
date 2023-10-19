@@ -25,7 +25,7 @@ git log --first-parent
 ### Added features
 
 + Allow passing pregenerated local solver as factory parameter for the Schwarz preconditioner [#1426](https://github.com/ginkgo-project/ginkgo/pull/1426)
-+ Add vector mean computation [#1275](https://github.com/ginkgo-project/ginkgo/pull/1275)
++ Add function to compute arithmetic mean of distributed vectors [#1275](https://github.com/ginkgo-project/ginkgo/pull/1275)
 + Adds `icpx` compiler supports [#1350](https://github.com/ginkgo-project/ginkgo/pull/1350)
 + Adds a batch::Ell matrix format that stores batched Ell matrices and provides spmv operations for these batched Ell matrices. [#1416](https://github.com/ginkgo-project/ginkgo/pull/1416)
 + Adds a batch::Dense matrix format that stores batched dense matrices and provides gemv operations for these dense matrices. [#1413](https://github.com/ginkgo-project/ginkgo/pull/1413)
