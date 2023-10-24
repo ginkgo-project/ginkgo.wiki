@@ -64,6 +64,7 @@ git log --first-parent
 + Fix PAPI logger destruction order [#1419](https://github.com/ginkgo-project/ginkgo/pull/1419)
 + Fix TAU logger compilation [#1422](https://github.com/ginkgo-project/ginkgo/pull/1422)
 + Fix relative criterion to not iterate if the residual is already zero [#1079](https://github.com/ginkgo-project/ginkgo/pull/1079)
++ Fix memory_order invocations with C++20 changes [#1402](https://github.com/ginkgo-project/ginkgo/pull/1402)
 
 ## Version 1.6.0
 
