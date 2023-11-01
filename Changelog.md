@@ -25,7 +25,8 @@ git log --first-parent
 
 ### Added features
 
-+ Add a batch::Bicgstab solver that enables iterative solution of batched linear systems [#1438](https://github.com/ginkgo-project/ginkgo/pull/1438).
++ Add device kernels (CUDA, HIP and DPCPP) for batch::Bicgstab solver. [1443](https://github.com/ginkgo-project/ginkgo/pull/1443).
++ Add a batch::Bicgstab solver (class, core and reference kernels) that enables iterative solution of batched linear systems [#1438](https://github.com/ginkgo-project/ginkgo/pull/1438).
 + Allow passing pregenerated local solver as factory parameter for the distributed Schwarz preconditioner [#1426](https://github.com/ginkgo-project/ginkgo/pull/1426)
 + Add function to compute arithmetic mean of dense and distributed vectors [#1275](https://github.com/ginkgo-project/ginkgo/pull/1275)
 + Adds `icpx` compiler supports [#1350](https://github.com/ginkgo-project/ginkgo/pull/1350)
