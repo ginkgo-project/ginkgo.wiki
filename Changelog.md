@@ -15,7 +15,7 @@ git log --first-parent
 
 ### Interface changes
 
-+ `const` Factory parameters can no longer be modified through `with_*` functions, as this breaks const-correctness [#1336](https://github.com/ginkgo-project/ginkgo/pull/1336)[#1439](https://github.com/ginkgo-project/ginkgo/pull/1439)
++ `const` Factory parameters can no longer be modified through `with_*` functions, as this breaks const-correctness [#1336](https://github.com/ginkgo-project/ginkgo/pull/1336) [#1439](https://github.com/ginkgo-project/ginkgo/pull/1439)
 
 ### Deprecations
 
