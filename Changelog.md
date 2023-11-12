@@ -32,6 +32,8 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Added features
 
++ Add a batch::Csr matrix format class and core and support for batched spmv kernels on CUDA, HIP and SYCL. [#1450](https://github.com/ginkgo-project/ginkgo/pull/1450)
+
 ### Improvements
 
 ### Fixes
