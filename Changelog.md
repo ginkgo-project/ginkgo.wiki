@@ -37,3 +37,5 @@ This file only contains the currently unreleased functionality. For the complete
 ### Improvements
 
 ### Fixes
+
++ Compilation with libc++ was fixed [#1463](https://github.com/ginkgo-project/ginkgo/pull/1463)
