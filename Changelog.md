@@ -9,6 +9,8 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Interface changes
 
++ The `gko::dim` single-parameter constructor is now `explicit` to avoid accidental conversion from integers [#1474](https://github.com/ginkgo-project/ginkgo/pull/1474)
+
 ### Deprecations
 
 
