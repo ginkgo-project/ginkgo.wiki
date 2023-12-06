@@ -47,3 +47,4 @@ This file only contains the currently unreleased functionality. For the complete
 ### Fixes
 
 + Compilation with libc++ was fixed [#1463](https://github.com/ginkgo-project/ginkgo/pull/1463)
++ Fix the `__cplusplus` by `_MSVC_LANG` in MSVC [#1496](https://github.com/ginkgo-project/ginkgo/pull/1496)
