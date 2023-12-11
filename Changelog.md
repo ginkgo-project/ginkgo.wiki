@@ -44,6 +44,8 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Improvements
 
++ Ginkgo installation now has separate `Ginkgo_Runtime` and `Ginkgo_Development` components for easier packaging [#1502](https://github.com/ginkgo-project/ginkgo/pull/1502)
+
 ### Fixes
 
 + Compilation with libc++ was fixed [#1463](https://github.com/ginkgo-project/ginkgo/pull/1463)
