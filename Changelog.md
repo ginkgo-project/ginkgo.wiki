@@ -15,6 +15,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Behavior changes
 
 + `gko::write_raw` now defaults to writing sparse output unless otherwise specified [#1533](https://github.com/ginkgo-project/ginkgo/pull/1533)
++ Ginkgo now adheres to the `--prefix` option for `cmake --install`, instead of overwriting it [#1534](https://github.com/ginkgo-project/ginkgo/pull/1534)
 
 ### Deprecations
 
