@@ -21,6 +21,13 @@ We might automate this altering in the future.
 
 This error only appears when having Ginkgo installed as a static library with CUDA, for shared libraries or when not having CUDA, the error should not occur.
 
+## The sync issue in old DPCPP (especially for 2023.0)
+If test/components/prefix_sum_dpcpp sometimes fails, it is related to the sync issue.  
+If the first kernel call does not really do anything but call sync in the end, the sync after the second call may not actually wait for second kernel.
+first kernel call (do not do anything due to condition) -> sync -> second kernel call -> sync (may not wait second kernel)
+It should be already fixed after final release 2023.1. If you face the error with compiler 2023.1, it might be not the final release.
+If you face any issue with the compiler >= 2023.1, please report it in github.
+
 ## Linking Error when compiling
 
 ### Arch Linux linking error with g++10
