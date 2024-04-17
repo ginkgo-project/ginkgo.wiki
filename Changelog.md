@@ -73,3 +73,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix read from matrix-market files with CR line endings [#1557](https://github.com/ginkgo-project/ginkgo/pull/1557)
 + Fix undefined behavior that shows up with libstdc++ debug builds [#1176](https://github.com/ginkgo-project/ginkgo/pull/1176)
 + Fix for CUDA 12.4 bug and METIS detection [#1569](https://github.com/ginkgo-project/ginkgo/pull/1569)
++ Fix the pkgconfig installtion with DESTDIR [#1597](https://github.com/ginkgo-project/ginkgo/pull/1597)
