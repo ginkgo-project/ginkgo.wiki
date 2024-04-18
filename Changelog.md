@@ -44,6 +44,7 @@ This file only contains the currently unreleased functionality. For the complete
 + The global `gko::solver::default_krylov_dim`, use instead `gko::solver::gmres_default_krylov_dim`.
 
 ### Added features
++ Add a batched Jacobi (scalar/block) preconditioner [#1542](https://github.com/ginkgo-project/ginkgo/pull/1542)
 + Add an example for batched iterative solver [#1553](https://github.com/ginkgo-project/ginkgo/pull/1553)
 + Add `add_scaled_identity` and `scale_add` for batch matrix formats. [#1528](https://github.com/ginkgo-project/ginkgo/pull/1528)
 + Add scaling for batch objects (matrix formats and multi-vectors). [#1527](https://github.com/ginkgo-project/ginkgo/pull/1527)
