@@ -58,6 +58,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add FileConfig [#1389](https://github.com/ginkgo-project/ginkgo/pull/1389)
 + Add Distributed Multigrid [#1269](https://github.com/ginkgo-project/ginkgo/pull/1269)
 + Add a mapping from simple Ginkgo types to native Kokkos types [#1358](https://github.com/ginkgo-project/ginkgo/pull/1358)
++ Add a segmented array class [#1545](https://github.com/ginkgo-project/ginkgo/pull/1545)
 
 ### Improvements
 
