@@ -60,6 +60,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add Distributed Multigrid [#1269](https://github.com/ginkgo-project/ginkgo/pull/1269) and coarsening method PGM [#1403](https://github.com/ginkgo-project/ginkgo/pull/1403)
 + Add a mapping from simple Ginkgo types to native Kokkos types [#1358](https://github.com/ginkgo-project/ginkgo/pull/1358)
 + Add a segmented array class [#1545](https://github.com/ginkgo-project/ginkgo/pull/1545)
++ Add a class for mapping between global and local indexing [#1543](https://github.com/ginkgo-project/ginkgo/pull/1543)
 
 ### Improvements
 
