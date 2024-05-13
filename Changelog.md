@@ -6,6 +6,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Version support changes
 + The Ginkgo license header now uses the SPDX format. [#1404](https://github.com/ginkgo-project/ginkgo/pull/1404)
++ Ginkgo changes the oneapi support to 2023.1+ [#1396](https://github.com/ginkgo-project/ginkgo/pull/1396)
 
 ### Interface changes
 
