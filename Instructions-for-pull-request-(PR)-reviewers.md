@@ -14,7 +14,7 @@ How to run the CI
 For internal PRs coming from the repository itself the CI builds will be run automatically. Look for the _Checks_ checkmark above the merge button and make sure it is green.
 
 For external PRs coming from other forks, you'll have to trigger the pipelines manually - __make sure the PR is not trying to do anything malicious before doing that!__
-Go to the [Run pipeline dialog](https://gitlab.com/ginkgo-project/ginkgo-public-ci/pipelines/new) in the public gitlab CI. Set the __Create for__ field to `check_pr`, and under __Variables__ add a variable with key `PR_ID` and set the value to the ID of the PR you want to check. (e.g. for PR #42 you should set the value to `42`).
+Go to the [Run pipeline dialog](https://gitlab.com/ginkgo-project/ginkgo-public-ci/-/pipelines/new) in the public gitlab CI. Set the __Run for branch name or tag__ field to `check_pr`, and under __Variables__ add a variable with key `PR_ID` and set the value to the ID of the PR you want to check. (e.g. for PR #42 you should set the value to `42`).
 The special job from the `check_pr` branch will create a new branch from the PR on Gitlab CI, which will cause the pipelines to be run for it. When you return to the PR on Github, you should see the __Checks__ checkmark in the PR.
 
 How to merge
