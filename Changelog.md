@@ -42,3 +42,4 @@ This file only contains the currently unreleased functionality. For the complete
 ### Improvements
 
 ### Fixes
++ Fix the algorithm usage of transposed triangular solver, which is the same as the original one not the default algorithm [#1641](https://github.com/ginkgo-project/ginkgo/pull/1641)
