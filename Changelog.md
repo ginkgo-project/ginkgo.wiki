@@ -5,6 +5,7 @@ This file only contains the currently unreleased functionality. For the complete
 ## Unreleased
 
 ### Version support changes
++ Ginkgo now requires a compiler with C++ 17 support [#1603](https://github.com/ginkgo-project/ginkgo/pull/1603)
 
 ### Interface changes
 
