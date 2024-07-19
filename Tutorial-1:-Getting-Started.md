@@ -88,7 +88,7 @@ Running unit tests [optional]
 Assuming you have built Ginkgo with `-DGINKGO_BUILD_TESTS=ON`, you can now run Ginkgo's unit tests by calling
 
 ```sh
-cd Debug/
+cd build/ # Change the directory to your build folder
 make test
 ```
 
