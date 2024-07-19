@@ -85,7 +85,7 @@ For a detailed description of all the available build options, please see the [I
 Running unit tests [optional]
 -----------------------------
 
-Assuming you have built Ginkgo with `-DGINKGO_BUILD_TESTS=ON`, you nocan nowun Ginkgo's unit tests by calling
+Assuming you have built Ginkgo with `-DGINKGO_BUILD_TESTS=ON`, you can now run Ginkgo's unit tests by calling
 
 ```sh
 cd Debug/
