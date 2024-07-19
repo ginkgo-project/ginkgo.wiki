@@ -35,10 +35,10 @@ If your system supports it, the easiest way to configure your installation is to
 ```sh
 ccmake ..
 ```
-and then configure the options as desired. After having generated the CMake configuration, you initiate the build process via
+and then configure (the default key is 'C' to do so) the options as desired. If you are unsure which options you want, don't specify anything and use the defaults we provide by running the `configure` option. After the configuration is done, you need to `generate` (the default key is 'G') the CMake configuration. If the generation was successful, you can exit (the default key is 'E') and initiate the build process via
 
 ```sh
-make -j4
+cmake --build ./ -j4
 ```
 
 where `4` defines the number of cores you want to use in the parallel compilation.
