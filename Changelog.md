@@ -41,6 +41,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add row and column scaling functionality to the distributed matrix [#1640](https://github.com/ginkgo-project/ginkgo/pull/1640)
 + Add `SolverProgress` logger printing out or storing to disk the individual scalars (and vectors) of an iterative solvers after each iteration [#1620](https://github.com/ginkgo-project/ginkgo/pull/1620)
 + Add new `ortho_method` parameter for GMRES, with classical Gram-Schmidt and classical Gram-Schmidt with re-orthogonalization options in addition to previously-available modified Gram-Schmidt [#1646](https://github.com/ginkgo-project/ginkgo/pull/1646)
++ Add file config support for Schwarz [#1658](https://github.com/ginkgo-project/ginkgo/pull/1658)
 
 ### Improvements
 
