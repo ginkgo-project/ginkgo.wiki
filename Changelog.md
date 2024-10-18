@@ -48,6 +48,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Improvements
 + Add workspace in residual norm check [#1687](https://github.com/ginkgo-project/ginkgo/pull/1687), which reduces the alloc/free and corresponding overhead.
++ Add example to show the file config usage [#1662](https://github.com/ginkgo-project/ginkgo/pull/1662)
 
 ### Fixes
 + Fix the algorithm usage of transposed triangular solver, which is the same as the original one not the default algorithm [#1641](https://github.com/ginkgo-project/ginkgo/pull/1641)
