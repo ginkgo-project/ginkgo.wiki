@@ -51,6 +51,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Improvements
 + Add workspace in residual norm check [#1687](https://github.com/ginkgo-project/ginkgo/pull/1687), which reduces the alloc/free and corresponding overhead.
++ Add distributed `VectorCache` and use it as workspace in `Schwarz` [#1687](https://github.com/ginkgo-project/ginkgo/pull/1688).
 + Add example to show the file config usage [#1662](https://github.com/ginkgo-project/ginkgo/pull/1662)
 
 ### Fixes
