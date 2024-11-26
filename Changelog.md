@@ -54,7 +54,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add distributed `VectorCache` and use it as workspace in `Schwarz` [#1688](https://github.com/ginkgo-project/ginkgo/pull/1688).
 + Add example to show the file config usage [#1662](https://github.com/ginkgo-project/ginkgo/pull/1662)
 + Improve compile time for batched solvers [#1629](https://github.com/ginkgo-project/ginkgo/pull/1629)
-+ Reduce the thrust conflict possibility by adding custom thrust namespace option [#1730](https://github.com/ginkgo-project/ginkgo/pull/1730)
++ Reduce the thrust conflict possibility by adding custom thrust namespace [#1730](https://github.com/ginkgo-project/ginkgo/pull/1730)
 
 ### Fixes
 + Fix the algorithm usage of transposed triangular solver, which is the same as the original one not the default algorithm [#1641](https://github.com/ginkgo-project/ginkgo/pull/1641)
