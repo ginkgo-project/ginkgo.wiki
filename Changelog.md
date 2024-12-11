@@ -12,6 +12,8 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Deprecations
 
++ The `experimental::EnableDistributedLinOp` has been removed, `EnableLinOp` can be used instead [#1751](https://github.com/ginkgo-project/ginkgo/pull/1751).
+
 ### Summary of previous deprecations
 
 + The `Executor::run` overload without a name as first parameter has been deprecated [#1667](https://github.com/ginkgo-project/ginkgo/pull/1667)
