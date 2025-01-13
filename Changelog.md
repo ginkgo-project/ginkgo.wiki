@@ -43,4 +43,6 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Improvements
 
++ Improve performance of factorization validation in benchmarks [#1766](https://github.com/ginkgo-project/ginkgo/pull/1766)
+
 ### Fixes
