@@ -4,7 +4,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ## Unreleased
 
-A cmake format style has been added to uniformize formatting for CMake files. [#1755](https://github.com/ginkgo-project/ginkgo/pull/1755)
++ A cmake format style has been added to uniformize formatting for CMake files. [#1755](https://github.com/ginkgo-project/ginkgo/pull/1755)
 
 ### Version support changes
 
