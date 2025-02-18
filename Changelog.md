@@ -48,6 +48,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add an example to show the distributed multigrid usage [#1769](https://github.com/ginkgo-project/ginkgo/pull/1769)
 + Add enable half in MPI [#1759](https://github.com/ginkgo-project/ginkgo/pull/1759)
 + Add yaml-cpp reader for config file in extension [#1677](https://github.com/ginkgo-project/ginkgo/pull/1677)
++ Add L1-Jacobi [#1310](https://github.com/ginkgo-project/ginkgo/pull/1310)
 
 ### Improvements
 
