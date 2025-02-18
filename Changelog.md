@@ -52,3 +52,5 @@ This file only contains the currently unreleased functionality. For the complete
 + Improve performance of factorization validation in benchmarks [#1766](https://github.com/ginkgo-project/ginkgo/pull/1766)
 
 ### Fixes
+
++ Fix the oneMKL GEMM issue on zero-sized matrix [#1756](https://github.com/ginkgo-project/ginkgo/pull/1756)
