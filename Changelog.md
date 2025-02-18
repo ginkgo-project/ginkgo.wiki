@@ -45,6 +45,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Added features
 
 + Add simplified configuration for stopping criteria [#1613](https://github.com/ginkgo-project/ginkgo/pull/1613)
++ Add an example to show the distributed multigrid usage [#1769](https://github.com/ginkgo-project/ginkgo/pull/1769)
 
 ### Improvements
 
