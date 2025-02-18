@@ -44,6 +44,8 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Added features
 
++ Add simplified configuration for stopping criteria [#1613](https://github.com/ginkgo-project/ginkgo/pull/1613)
+
 ### Improvements
 
 + Improve performance of factorization validation in benchmarks [#1766](https://github.com/ginkgo-project/ginkgo/pull/1766)
