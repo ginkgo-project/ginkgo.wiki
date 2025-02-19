@@ -57,3 +57,4 @@ This file only contains the currently unreleased functionality. For the complete
 ### Fixes
 
 + Fix the oneMKL GEMM issue on zero-sized matrix [#1756](https://github.com/ginkgo-project/ginkgo/pull/1756)
++ Fix error with ILU/IC generation and default algorithm on OpenMP [#1783](https://github.com/ginkgo-project/ginkgo/pull/1783)
