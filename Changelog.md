@@ -50,6 +50,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add yaml-cpp reader for config file in extension [#1677](https://github.com/ginkgo-project/ginkgo/pull/1677)
 + Add L1-Jacobi [#1310](https://github.com/ginkgo-project/ginkgo/pull/1310)
 + Add reusable permutation and transpose operations [#1338](https://github.com/ginkgo-project/ginkgo/pull/1338)
++ Add collective communication interface and dense/neighborhood implementation of the interface [#1780](https://github.com/ginkgo-project/ginkgo/pull/1780)
 
 ### Improvements
 
