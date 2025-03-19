@@ -49,7 +49,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add an example to show the distributed multigrid usage [#1769](https://github.com/ginkgo-project/ginkgo/pull/1769)
 + Add enable half in MPI [#1759](https://github.com/ginkgo-project/ginkgo/pull/1759)
 + Add yaml-cpp reader for config file in extension [#1677](https://github.com/ginkgo-project/ginkgo/pull/1677)
-+ Add L1-Jacobi [#1310](https://github.com/ginkgo-project/ginkgo/pull/1310)
++ Add sequential and distributed L1-Jacobi [#1310](https://github.com/ginkgo-project/ginkgo/pull/1310), [#1806](https://github.com/ginkgo-project/ginkgo/pull/1806)
 + Add reusable permutation and transpose operations [#1338](https://github.com/ginkgo-project/ginkgo/pull/1338)
 + Add collective communication interface and dense/neighborhood implementation of the interface [#1780](https://github.com/ginkgo-project/ginkgo/pull/1780)
 + Add local-to-global index mapping [#1707](https://github.com/ginkgo-project/ginkgo/pull/1707)
