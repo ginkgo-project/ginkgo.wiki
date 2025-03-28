@@ -44,6 +44,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Added features
 
++ Add chebyshev iteration solver [#1289](https://github.com/ginkgo-project/ginkgo/pull/1289)
 + Add a two-level Schwarz preconditioner [#1431](https://github.com/ginkgo-project/ginkgo/pull/1431)
 + Add simplified configuration for stopping criteria [#1613](https://github.com/ginkgo-project/ginkgo/pull/1613)
 + Add an example to show the distributed multigrid usage [#1769](https://github.com/ginkgo-project/ginkgo/pull/1769)
