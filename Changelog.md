@@ -57,6 +57,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add collective communication interface and dense/neighborhood implementation of the interface [#1780](https://github.com/ginkgo-project/ginkgo/pull/1780)
 + Add local-to-global index mapping [#1707](https://github.com/ginkgo-project/ginkgo/pull/1707)
 + Add Minres solver [#975](https://github.com/ginkgo-project/ginkgo/pull/975)
++ Add `array::copy_to_host` utility function [#1835](https://github.com/ginkgo-project/ginkgo/pull/1835)
 
 ### Improvements
 
