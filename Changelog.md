@@ -59,12 +59,13 @@ This file only contains the currently unreleased functionality. For the complete
 + Add local-to-global index mapping [#1707](https://github.com/ginkgo-project/ginkgo/pull/1707)
 + Add Minres solver [#975](https://github.com/ginkgo-project/ginkgo/pull/975)
 + Add `array::copy_to_host` utility function [#1835](https://github.com/ginkgo-project/ginkgo/pull/1835)
-+ Add bfloat16 support and corresponding MPI function [#1825](https://github.com/ginkgo-project/ginkgo/pull/1825),[#1827](https://github.com/ginkgo-project/ginkgo/pull/1827)
++ Add bfloat16 support and corresponding MPI function [#1825](https://github.com/ginkgo-project/ginkgo/pull/1825), [#1827](https://github.com/ginkgo-project/ginkgo/pull/1827)
 + Add mixed precision support for distributed matrix when the underlying matrix also support mixed precision [#1819](https://github.com/ginkgo-project/ginkgo/pull/1819).
 
 ### Improvements
 
 + Improve performance of factorization validation in benchmarks [#1766](https://github.com/ginkgo-project/ginkgo/pull/1766)
++ Allow the ValueType rather than solver type in precondition Ic [#1811](https://github.com/ginkgo-project/ginkgo/pull/1811) and Ilu [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828). Note. It introduces the behavior change for config usage. Please take a look at the behavior changes section.
 
 ### Fixes
 
