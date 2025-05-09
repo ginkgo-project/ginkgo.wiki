@@ -12,7 +12,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Behavior changes
 
 + A cmake format style has been added to uniformize formatting for CMake files. [#1755](https://github.com/ginkgo-project/ginkgo/pull/1755)
-+ The file config for preconditioner Ic and Ilu only takes `value_type` not the `l_solver_type` and users need to provide the factorization and solver. [#1811](https://github.com/ginkgo-project/ginkgo/pull/1811), [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828)
++ The file config for preconditioner Ic and Ilu only takes `value_type` not the `l_solver_type` or `u_solver_type` [#1811](https://github.com/ginkgo-project/ginkgo/pull/1811), [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828)
 
 ### Deprecations
 
@@ -65,7 +65,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Improvements
 
 + Improve performance of factorization validation in benchmarks [#1766](https://github.com/ginkgo-project/ginkgo/pull/1766)
-+ Allow the ValueType additionally in precondition Ic [#1811](https://github.com/ginkgo-project/ginkgo/pull/1811) and Ilu [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828) and Ilu [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828). Note. It introduces the behavior change for config usage. Please take a look at the behavior changes section.
++ Allow the ValueType additionally in precondition Ic [#1811](https://github.com/ginkgo-project/ginkgo/pull/1811) and Ilu [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828) and Ilu [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828). Note. It introduces the behavior changes for config usage. Please take a look at the behavior changes section.
 
 ### Fixes
 
