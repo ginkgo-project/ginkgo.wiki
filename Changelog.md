@@ -61,6 +61,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add `array::copy_to_host` utility function [#1835](https://github.com/ginkgo-project/ginkgo/pull/1835)
 + Add bfloat16 support and corresponding MPI function [#1825](https://github.com/ginkgo-project/ginkgo/pull/1825), [#1827](https://github.com/ginkgo-project/ginkgo/pull/1827)
 + Add mixed precision support for distributed matrix when the underlying matrix also support mixed precision [#1819](https://github.com/ginkgo-project/ginkgo/pull/1819).
++ Add distributed RowGatherer which is used by the distributed matrix to handle the communication [#1589](https://github.com/ginkgo-project/ginkgo/pull/1589)
 
 ### Improvements
 
