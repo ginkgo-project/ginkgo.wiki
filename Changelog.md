@@ -13,6 +13,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 + A cmake format style has been added to uniformize formatting for CMake files. [#1755](https://github.com/ginkgo-project/ginkgo/pull/1755)
 + The file config for preconditioner Ic and Ilu only takes `value_type` not the `l_solver_type` or `u_solver_type` [#1811](https://github.com/ginkgo-project/ginkgo/pull/1811), [#1828](https://github.com/ginkgo-project/ginkgo/pull/1828)
++ The distributed matrix now uses collective neighborhood communication if possible [#1589](https://github.com/ginkgo-project/ginkgo/pull/1589)
 
 ### Deprecations
 
