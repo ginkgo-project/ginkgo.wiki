@@ -76,3 +76,5 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix error with ILU/IC generation and default algorithm on OpenMP [#1783](https://github.com/ginkgo-project/ginkgo/pull/1783)
 + Avoid NaN values being propagated through multiplications with zero scalars in linear combination apply and simple BLAS operations [#1573](https://github.com/ginkgo-project/ginkgo/pull/1573)
 + Fix IR `move` operation [#1812](https://github.com/ginkgo-project/ginkgo/pull/1812)
++ Fix CUDA 12.2 null rowptr issue when setting the cusparse CSR matrix [#1843](https://github.com/ginkgo-project/ginkgo/pull/1843)
++ Fix COO unsupported exception on an empty matrix with 16bit precision [#1843](https://github.com/ginkgo-project/ginkgo/pull/1843)
