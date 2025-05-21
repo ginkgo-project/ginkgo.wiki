@@ -78,3 +78,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix IR `move` operation [#1812](https://github.com/ginkgo-project/ginkgo/pull/1812)
 + Fix CUDA 12.2 null rowptr issue when setting the cusparse CSR matrix [#1843](https://github.com/ginkgo-project/ginkgo/pull/1843)
 + Fix COO unsupported exception on an empty matrix with 16bit precision [#1843](https://github.com/ginkgo-project/ginkgo/pull/1843)
++ Fix METIS detection when GKLib is linked into the METIS library [#1847](https://github.com/ginkgo-project/ginkgo/pull/1847)
