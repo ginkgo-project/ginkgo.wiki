@@ -46,7 +46,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Added features
 
-+ Add a pipelined CG solver [#1824](https://github.com/ginkgo-project/ginkgo/pull/1824)
++ Add a pipelined CG solver [#1838](https://github.com/ginkgo-project/ginkgo/pull/1824), [#1824](https://github.com/ginkgo-project/ginkgo/pull/1838)
 + Add Coo Transpose/Conj-Transpose [#1816](https://github.com/ginkgo-project/ginkgo/pull/1816)
 + Add chebyshev iteration solver [#1289](https://github.com/ginkgo-project/ginkgo/pull/1289)
 + Add a two-level Schwarz preconditioner [#1431](https://github.com/ginkgo-project/ginkgo/pull/1431)
