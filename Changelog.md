@@ -82,3 +82,5 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix COO unsupported exception on an empty matrix with 16bit precision [#1843](https://github.com/ginkgo-project/ginkgo/pull/1843)
 + Fix METIS detection when GKLib is linked into the METIS library [#1847](https://github.com/ginkgo-project/ginkgo/pull/1847)
 + Fix bfloat16 issue on CUDA before cuda 12.2 and oneAPI before oneAPI 2024.2 [#1848](https://github.com/ginkgo-project/ginkgo/pull/1848)
++ Fix wrong ballot result from H100 with CUDA 12.2 - 12.4 [#1849](https://github.com/ginkgo-project/ginkgo/pull/1849)
+
