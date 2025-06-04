@@ -75,7 +75,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Fixes
 
 + Fix the oneMKL GEMM issue on zero-sized matrix [#1756](https://github.com/ginkgo-project/ginkgo/pull/1756)
-+ Fix error with ILU/IC generation and default algorithm on OpenMP [#1783](https://github.com/ginkgo-project/ginkgo/pull/1783)
++ Fix error with ILU/IC generation and default algorithm on OpenMP [#1783](https://github.com/ginkgo-project/ginkgo/pull/1783), [#1855](https://github.com/ginkgo-project/ginkgo/pull/1855)
 + Avoid NaN values being propagated through multiplications with zero scalars in linear combination apply and simple BLAS operations [#1573](https://github.com/ginkgo-project/ginkgo/pull/1573)
 + Fix IR `move` operation [#1812](https://github.com/ginkgo-project/ginkgo/pull/1812)
 + Fix CUDA 12.2 null rowptr issue when setting the cusparse CSR matrix [#1843](https://github.com/ginkgo-project/ginkgo/pull/1843)
