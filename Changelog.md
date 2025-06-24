@@ -43,5 +43,6 @@ This file only contains the currently unreleased functionality. For the complete
 ### Added features
 
 ### Improvements
++ check the config validity [#1792](https://github.com/ginkgo-project/ginkgo/pull/1792)
 
 ### Fixes
