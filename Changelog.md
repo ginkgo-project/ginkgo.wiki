@@ -45,6 +45,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Improvements
 + check the config validity [#1792](https://github.com/ginkgo-project/ginkgo/pull/1792)
 + improve Coo as non local matrix in distributed matrix [#1883](https://github.com/ginkgo-project/ginkgo/pull/1883)
++ Added more options to the BLAS and solver benchmarks [#1884](https://github.com/ginkgo-project/ginkgo/pull/1884)
 
 ### Fixes
 + Fixes an error when running with MPICH-based MPI implementations [#1875](https://github.com/ginkgo-project/ginkgo/pull/1875)
