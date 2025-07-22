@@ -50,3 +50,4 @@ This file only contains the currently unreleased functionality. For the complete
 ### Fixes
 + Fixes an error when running with MPICH-based MPI implementations [#1875](https://github.com/ginkgo-project/ginkgo/pull/1875)
 + Fix the inverse iteration example [#1878](https://github.com/ginkgo-project/ginkgo/pull/1878)
++ Fix ginkgo CMake `try_compile` variable used by the other project with newer CMake [#1895](https://github.com/ginkgo-project/ginkgo/pull/1895)
