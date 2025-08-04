@@ -48,6 +48,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Added more options to the BLAS and solver benchmarks [#1884](https://github.com/ginkgo-project/ginkgo/pull/1884)
 
 ### Fixes
-+ Fixes an error when running with MPICH-based MPI implementations [#1875](https://github.com/ginkgo-project/ginkgo/pull/1875)
++ Fix an error when running with MPICH-based MPI implementations [#1875](https://github.com/ginkgo-project/ginkgo/pull/1875)
 + Fix the inverse iteration example [#1878](https://github.com/ginkgo-project/ginkgo/pull/1878)
 + Fix ginkgo CMake `try_compile` variable used by the other project with newer CMake [#1895](https://github.com/ginkgo-project/ginkgo/pull/1895)
++ Fix typename issue from MSVC with CUDA [#1904](https://github.com/ginkgo-project/ginkgo/pull/1904)
