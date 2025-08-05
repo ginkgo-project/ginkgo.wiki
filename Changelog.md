@@ -52,3 +52,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix the inverse iteration example [#1878](https://github.com/ginkgo-project/ginkgo/pull/1878)
 + Fix ginkgo CMake `try_compile` variable used by the other project with newer CMake [#1895](https://github.com/ginkgo-project/ginkgo/pull/1895)
 + Fix typename issue from MSVC with CUDA [#1904](https://github.com/ginkgo-project/ginkgo/pull/1904)
++ Fix strict alias issue [#1903](https://github.com/ginkgo-project/ginkgo/pull/1903)
