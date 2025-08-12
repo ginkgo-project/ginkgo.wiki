@@ -55,3 +55,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix strict alias issue [#1903](https://github.com/ginkgo-project/ginkgo/pull/1903)
 + Fix MSVC with Intel MPI [#1906](https://github.com/ginkgo-project/ginkgo/pull/1906)
 + Handle unsupported cuda architectures in function properly [#1853](https://github.com/ginkgo-project/ginkgo/pull/1853)
++ Fix a bug in the matrix assembly for GPU-aware MPI [#1887](https://github.com/ginkgo-project/ginkgo/pull/1887)
