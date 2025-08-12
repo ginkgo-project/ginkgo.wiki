@@ -54,3 +54,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix typename issue from MSVC with CUDA [#1904](https://github.com/ginkgo-project/ginkgo/pull/1904)
 + Fix strict alias issue [#1903](https://github.com/ginkgo-project/ginkgo/pull/1903)
 + Fix MSVC with Intel MPI [#1906](https://github.com/ginkgo-project/ginkgo/pull/1906)
++ Handle unsupported cuda architectures in function properly [#1853](https://github.com/ginkgo-project/ginkgo/pull/1853)
