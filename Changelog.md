@@ -41,6 +41,7 @@ This file only contains the currently unreleased functionality. For the complete
 + The `std::initializer_list` overloads of matrix `create` methods and constructors are deprecated in favor of explicit `array` parameters
 
 ### Added features
++ The distributed Vector supports creating a sub-vector [#1894](https://github.com/ginkgo-project/ginkgo/pull/1894)
 
 ### Improvements
 + check the config validity [#1792](https://github.com/ginkgo-project/ginkgo/pull/1792)
