@@ -61,3 +61,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix a bug in the matrix assembly for GPU-aware MPI [#1887](https://github.com/ginkgo-project/ginkgo/pull/1887)
 + Fix clang 16 `dynamic_cast` to final class [#1924](https://github.com/ginkgo-project/ginkgo/pull/1924)
 + Fix CUDA 13 building issue [#1926](https://github.com/ginkgo-project/ginkgo/pull/1926)
++ Fix bug in ParILUT threshold select for larger matrices on GPUs [#1877](https://github.com/ginkgo-project/ginkgo/pull/1877)
