@@ -43,6 +43,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Added features
 + The distributed Vector supports creating a sub-vector [#1894](https://github.com/ginkgo-project/ginkgo/pull/1894)
 + Benchmark can test solver without reinitialization [#1881](https://github.com/ginkgo-project/ginkgo/pull/1881), [#1916](https://github.com/ginkgo-project/ginkgo/pull/1916)
++ New sparse matrix-matrix multiplication and addition interfaces, including ones that support value updates without structural changes [#1934](https://github.com/ginkgo-project/ginkgo/pull/1934)
 
 ### Improvements
 + check the config validity [#1792](https://github.com/ginkgo-project/ginkgo/pull/1792)
