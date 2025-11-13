@@ -46,9 +46,10 @@ This file only contains the currently unreleased functionality. For the complete
 + New sparse matrix-matrix multiplication and addition interfaces, including ones that support value updates without structural changes [#1934](https://github.com/ginkgo-project/ginkgo/pull/1934)
 
 ### Improvements
-+ check the config validity [#1792](https://github.com/ginkgo-project/ginkgo/pull/1792)
-+ improve config error message [#1944](https://github.com/ginkgo-project/ginkgo/pull/1944)
-+ improve Coo as non local matrix in distributed matrix [#1883](https://github.com/ginkgo-project/ginkgo/pull/1883)
++ Check the config validity [#1792](https://github.com/ginkgo-project/ginkgo/pull/1792)
++ Allow `gko::write` for LinOp [#1937](https://github.com/ginkgo-project/ginkgo/pull/1937)
++ Improve config error message [#1944](https://github.com/ginkgo-project/ginkgo/pull/1944)
++ Improve Coo as non local matrix in distributed matrix [#1883](https://github.com/ginkgo-project/ginkgo/pull/1883)
 + Added more options to the BLAS and solver benchmarks [#1884](https://github.com/ginkgo-project/ginkgo/pull/1884)
 + Merged dot products in the PIPECG algorithm [#1908](https://github.com/ginkgo-project/ginkgo/pull/1908)
 + Allow specifying stopping criterion parameters with arguments involving narrowing conversions, so that builds are no longer failing with iteration counts of type `int` [#1941](https://github.com/ginkgo-project/ginkgo/pull/1941)
