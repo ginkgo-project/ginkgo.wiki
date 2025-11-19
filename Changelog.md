@@ -11,6 +11,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Behavior changes
 
 + Remove the dummy git hook that was installed by default to prevent unformatted commits [#1873](https://github.com/ginkgo-project/ginkgo/pull/1873)
++ Default collective communicator is a Dense communicator, rather than a neighborhood communicator [#1949](https://github.com/ginkgo-project/ginkgo/pull/1949)
 
 ### Deprecations
 
