@@ -56,6 +56,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Allow specifying stopping criterion parameters with arguments involving narrowing conversions, so that builds are no longer failing with iteration counts of type `int` [#1941](https://github.com/ginkgo-project/ginkgo/pull/1941)
 + Improved error messages with unsupported ValueType or IndexType [#1945](https://github.com/ginkgo-project/ginkgo/pull/1945)
 + Improve distributed SpMV performance by submitting next local kernel before waiting for row gatherer [#1882](https://github.com/ginkgo-project/ginkgo/pull/1882)
++ Support ARM, ROCm 7, and CUDA 13 with CI validation [#1954](https://github.com/ginkgo-project/ginkgo/pull/1954)
 
 ### Fixes
 + Fix an error when running with MPICH-based MPI implementations [#1875](https://github.com/ginkgo-project/ginkgo/pull/1875)
