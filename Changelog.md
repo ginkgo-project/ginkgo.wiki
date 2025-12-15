@@ -41,5 +41,6 @@ This file only contains the currently unreleased functionality. For the complete
 ### Added features
 
 ### Improvements
++ Simplified interface for specifying stopping criteria [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
 
 ### Fixes
