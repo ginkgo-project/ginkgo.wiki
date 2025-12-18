@@ -42,5 +42,6 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
++ `array::resize_and_reset` is now exception-safe when the allocation fails [#1963](https://github.com/ginkgo-project/ginkgo/pull/1963)
 
 ### Fixes
