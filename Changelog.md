@@ -40,7 +40,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Added features
 + Minimum iteration stopping criterion that avoids checking the provided inner stopping criteria for the first iterations [#1951](https://github.com/ginkgo-project/ginkgo/pull/1951)
-+ Add lightweight view representation of dense matrices for kernels [#1978](https://github.com/ginkgo-project/ginkgo/pull/1978), and ell matrices [#1991](https://github.com/ginkgo-project/ginkgo/pull/1991)
++ Add lightweight view representation of dense matrices for kernels [#1978](https://github.com/ginkgo-project/ginkgo/pull/1978), ell matrices [#1991](https://github.com/ginkgo-project/ginkgo/pull/1991) and Coo matrices [#1992](https://github.com/ginkgo-project/ginkgo/pull/1992)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
