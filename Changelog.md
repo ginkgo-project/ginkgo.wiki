@@ -7,7 +7,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Version support changes
 
 ### Interface changes
-
+No chain apply anymore [#2001](https://github.com/ginkgo-project/ginkgo/pull/2001)
 ### Behavior changes
 
 ### Deprecations
