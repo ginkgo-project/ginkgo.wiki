@@ -6,7 +6,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Version support changes
 
-+ After [#2003](https://github.com/ginkgo-project/ginkgo/pull/2003), Ginkgo supports ROCm from 4.5+ to 6.0.2+
++ After [#2003](https://github.com/ginkgo-project/ginkgo/pull/2003), Ginkgo supports ROCm from 4.5+ to 6.2.0+
 
 ### Interface changes
 
