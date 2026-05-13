@@ -17,6 +17,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Behavior changes
 
 ### Deprecations
++ Distributed matrix functions, `get_local_matrix()` and `get_non_local_matrix()` have been deprecated, and the new functions are `get_diag_matrix()` and `get_off_diag_matrix()`. We hope that this reduces confusion on their behaviour. [#2017](https://github.com/ginkgo-project/ginkgo/pull/2017)
 
 ### Summary of previous deprecations
 
