@@ -7,6 +7,7 @@ This file only contains the currently unreleased functionality. For the complete
 ### Version support changes
 
 + After [#2003](https://github.com/ginkgo-project/ginkgo/pull/2003), Ginkgo supports ROCm from 4.5+ to 6.2.0+
++ After [#2023](https://github.com/ginkgo-project/ginkgo/pull/2023), Ginkgo supports oneAPI from 2024.1+
 
 ### Interface changes
 
@@ -50,6 +51,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add lightweight view representation of Dense [#1978](https://github.com/ginkgo-project/ginkgo/pull/1978), Ell [#1991](https://github.com/ginkgo-project/ginkgo/pull/1991), Coo [#1992](https://github.com/ginkgo-project/ginkgo/pull/1992), Sellp [#1993](https://github.com/ginkgo-project/ginkgo/pull/1993), Hybrid [#2004](https://github.com/ginkgo-project/ginkgo/pull/2004) for kernels
 + Add a RowScatterer class, which enables scattering and accumulation at receiver. It is the inverse of the RowGatherer class [#1995](https://github.com/ginkgo-project/ginkgo/pull/1995)
 + Add support for cuDSS for use as a direct solver. [#1999](https://github.com/ginkgo-project/ginkgo/pull/1999)
++ Add support for triangular solvers with the DpcppExecutor [#2023](https://github.com/ginkgo-project/ginkgo/pull/2023)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
