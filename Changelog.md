@@ -58,3 +58,4 @@ This file only contains the currently unreleased functionality. For the complete
 + `array::resize_and_reset` is now exception-safe when the allocation fails [#1963](https://github.com/ginkgo-project/ginkgo/pull/1963)
 
 ### Fixes
++ Fix missing `thrust/tuple.h` header in CCCL 3.3.3 [#2028](https://github.com/ginkgo-project/ginkgo/pull/2028)
