@@ -59,3 +59,4 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Fixes
 + Fix missing `thrust/tuple.h` header in CCCL 3.3.3 [#2028](https://github.com/ginkgo-project/ginkgo/pull/2028)
++ Fix MSVC nested `initializer_list` in member initialization list and type name difference [#2029](https://github.com/ginkgo-project/ginkgo/pull/2029)
