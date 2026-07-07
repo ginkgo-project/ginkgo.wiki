@@ -14,6 +14,7 @@ This file only contains the currently unreleased functionality. For the complete
 + No chain `LinOp::apply` anymore [#2001](https://github.com/ginkgo-project/ginkgo/pull/2001)
 + Template parameters other than a value type aren't allowed for `preconditioner::Ic` and `preconditioner::Ilu` [#1998](https://github.com/ginkgo-project/ginkgo/pull/1998)
 + The apply functions in `distributed::RowGatherer` take a `GenericDenseCache` as workspace argument [#1996](https://github.com/ginkgo-project/ginkgo/pull/1996)
++ `clone` is not longer under `PolymorphicObject`. it is moved to `Cloneable` and class can optionally inherit from `Cloneable` to support `clone`. [#2005](https://github.com/ginkgo-project/ginkgo/pull/2005)
 
 ### Behavior changes
 
