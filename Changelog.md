@@ -53,6 +53,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add a RowScatterer class, which enables scattering and accumulation at receiver. It is the inverse of the RowGatherer class [#1995](https://github.com/ginkgo-project/ginkgo/pull/1995)
 + Add support for cuDSS for use as a direct solver. [#1999](https://github.com/ginkgo-project/ginkgo/pull/1999)
 + Add support for triangular solvers with the DpcppExecutor [#2023](https://github.com/ginkgo-project/ginkgo/pull/2023)
++ Distributed Matrix can write owning matrices to mtx by assuming the col index map is the same as row's [#2053](https://github.com/ginkgo-project/ginkgo/pull/2053) 
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
