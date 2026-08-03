@@ -15,11 +15,13 @@ This file only contains the currently unreleased functionality. For the complete
 + Template parameters other than a value type aren't allowed for `preconditioner::Ic` and `preconditioner::Ilu` [#1998](https://github.com/ginkgo-project/ginkgo/pull/1998)
 + The apply functions in `distributed::RowGatherer` take a `GenericDenseCache` as workspace argument [#1996](https://github.com/ginkgo-project/ginkgo/pull/1996)
 + `clone` is not longer under `PolymorphicObject`. it is moved to `Cloneable` and class can optionally inherit from `Cloneable` to support `clone`. [#2005](https://github.com/ginkgo-project/ginkgo/pull/2005)
++ Csr strategy uses enum csr::spmv_strategy now and the shared_ptr way on strategy_type is deprecated. [#2024](https://github.com/ginkgo-project/ginkgo/pull/2024)
 
 ### Behavior changes
 
 ### Deprecations
 + Distributed matrix functions, `get_local_matrix()` and `get_non_local_matrix()` have been deprecated, and the new functions are `get_diag_matrix()` and `get_off_diag_matrix()`. We hope that this reduces confusion on their behaviour. [#2017](https://github.com/ginkgo-project/ginkgo/pull/2017)
++ `std::make_shared<Csr<...>::<strategy_type>>...` has been deprecated, and the new functions are just enum `gko::matrix::csr::spmv_strategy::<strategy>`. [#2024](https://github.com/ginkgo-project/ginkgo/pull/2024)
 
 ### Summary of previous deprecations
 
