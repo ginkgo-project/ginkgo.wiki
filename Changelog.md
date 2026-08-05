@@ -16,6 +16,7 @@ This file only contains the currently unreleased functionality. For the complete
 + The apply functions in `distributed::RowGatherer` take a `GenericDenseCache` as workspace argument [#1996](https://github.com/ginkgo-project/ginkgo/pull/1996)
 + `clone` is not longer under `PolymorphicObject`. it is moved to `Cloneable` and class can optionally inherit from `Cloneable` to support `clone`. [#2005](https://github.com/ginkgo-project/ginkgo/pull/2005)
 + Csr strategy uses enum csr::spmv_strategy now and the shared_ptr way on strategy_type is deprecated. [#2024](https://github.com/ginkgo-project/ginkgo/pull/2024)
++ No HWLOC usage in Ginkgo. `struct machine_topology (MachineTopology)`, `get_closest_pus()`,  and `get_closest_numa()` are removed [#2060](https://github.com/ginkgo-project/ginkgo/pull/2060)
 
 ### Behavior changes
 
