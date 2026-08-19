@@ -52,7 +52,7 @@ This file only contains the currently unreleased functionality. For the complete
 
 ### Added features
 + Minimum iteration stopping criterion that avoids checking the provided inner stopping criteria for the first iterations [#1951](https://github.com/ginkgo-project/ginkgo/pull/1951)
-+ Add lightweight view representation of Dense [#1978](https://github.com/ginkgo-project/ginkgo/pull/1978), Ell [#1991](https://github.com/ginkgo-project/ginkgo/pull/1991), Coo [#1992](https://github.com/ginkgo-project/ginkgo/pull/1992), Sellp [#1993](https://github.com/ginkgo-project/ginkgo/pull/1993), Hybrid [#2004](https://github.com/ginkgo-project/ginkgo/pull/2004) for kernels
++ Add lightweight view representation of Dense [#1978](https://github.com/ginkgo-project/ginkgo/pull/1978), Ell [#1991](https://github.com/ginkgo-project/ginkgo/pull/1991), Coo [#1992](https://github.com/ginkgo-project/ginkgo/pull/1992), Sellp [#1993](https://github.com/ginkgo-project/ginkgo/pull/1993), Hybrid [#2004](https://github.com/ginkgo-project/ginkgo/pull/2004), Csr [#2020](https://github.com/ginkgo-project/ginkgo/pull/2020) for kernels
 + Add a RowScatterer class, which enables scattering and accumulation at receiver. It is the inverse of the RowGatherer class [#1995](https://github.com/ginkgo-project/ginkgo/pull/1995)
 + Add support for cuDSS for use as a direct solver. [#1999](https://github.com/ginkgo-project/ginkgo/pull/1999)
 + Add support for triangular solvers with the DpcppExecutor [#2023](https://github.com/ginkgo-project/ginkgo/pull/2023)
