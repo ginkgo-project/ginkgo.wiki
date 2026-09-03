@@ -70,3 +70,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix MSVC nested `initializer_list` in member initialization list and type name difference [#2029](https://github.com/ginkgo-project/ginkgo/pull/2029)
 + Fix MSVC with CMake 4.1+ too many symbols issue [#2049](https://github.com/ginkgo-project/ginkgo/pull/2049)
 + Workaround for cuda 13.3 `typename decltype` issue [#2076](https://github.com/ginkgo-project/ginkgo/pull/2076)
++ Fix benchmark output parsing issue [#2090](https://github.com/ginkgo-project/ginkgo/pull/2090)
