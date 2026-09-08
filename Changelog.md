@@ -60,6 +60,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add a uniform coarsening algorithm [#2016](https://github.com/ginkgo-project/ginkgo/pull/2016)
 + Add PMIS coarsening algorithm [#2035](https://github.com/ginkgo-project/ginkgo/pull/2035)
 + Add validation to matrix [#2081](https://github.com/ginkgo-project/ginkgo/pull/2081) and solver [#2082](https://github.com/ginkgo-project/ginkgo/pull/2082)
++ Add a restart ratio parameter for GMRES[#2073](https://github.com/ginkgo-project/ginkgo/pull/2073)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
