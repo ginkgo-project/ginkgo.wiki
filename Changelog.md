@@ -61,6 +61,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add PMIS coarsening algorithm [#2035](https://github.com/ginkgo-project/ginkgo/pull/2035), [#2037](https://github.com/ginkgo-project/ginkgo/pull/2037)
 + Add validation to matrix [#2081](https://github.com/ginkgo-project/ginkgo/pull/2081) and solver [#2082](https://github.com/ginkgo-project/ginkgo/pull/2082)
 + Add a restart ratio parameter for GMRES[#2073](https://github.com/ginkgo-project/ginkgo/pull/2073)
++ Add an iterator that applies tranformation on dereference [#1836](https://github.com/ginkgo-project/ginkgo/pull/1836)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
