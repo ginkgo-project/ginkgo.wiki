@@ -62,6 +62,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add validation to matrix [#2081](https://github.com/ginkgo-project/ginkgo/pull/2081) and solver [#2082](https://github.com/ginkgo-project/ginkgo/pull/2082)
 + Add a restart ratio parameter for GMRES [#2073](https://github.com/ginkgo-project/ginkgo/pull/2073)
 + Add a distributed SpGEMM operation  with `Matrix::multiply` [#2047](https://github.com/ginkgo-project/ginkgo/pull/2047)
++ Add a distributed transpose operation  with `Matrix::transpose` [#2097](https://github.com/ginkgo-project/ginkgo/pull/2097)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
