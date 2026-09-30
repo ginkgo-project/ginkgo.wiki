@@ -75,3 +75,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Workaround for cuda 13.3 `typename decltype` issue [#2076](https://github.com/ginkgo-project/ginkgo/pull/2076)
 + Fix benchmark output parsing issue [#2090](https://github.com/ginkgo-project/ginkgo/pull/2090)
 + Fix issue when exceeding CUDA grid limit in col_reduction_2d [#2074](https://github.com/ginkgo-project/ginkgo/pull/2074)
++ Fix OMP reduction, and cpu allocator alignment [#2106](https://github.com/ginkgo-project/ginkgo/pull/2106)
