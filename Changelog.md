@@ -63,6 +63,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add a restart ratio parameter for GMRES [#2073](https://github.com/ginkgo-project/ginkgo/pull/2073)
 + Add a distributed SpGEMM operation  with `Matrix::multiply` [#2047](https://github.com/ginkgo-project/ginkgo/pull/2047)
 + Add a distributed transpose operation  with `Matrix::transpose` [#2097](https://github.com/ginkgo-project/ginkgo/pull/2097)
++ Add nullspace support for iterative solvers [#2110](https://github.com/ginkgo-project/ginkgo/pull/2110)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
