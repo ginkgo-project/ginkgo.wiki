@@ -64,6 +64,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add a distributed SpGEMM operation  with `Matrix::multiply` [#2047](https://github.com/ginkgo-project/ginkgo/pull/2047)
 + Add a distributed transpose operation  with `Matrix::transpose` [#2097](https://github.com/ginkgo-project/ginkgo/pull/2097)
 + Add nullspace support for iterative solvers [#2110](https://github.com/ginkgo-project/ginkgo/pull/2110)
++ Add a generic generate_reuse interface to LinOpFactory [#2116](https://github.com/ginkgo-project/ginkgo/pull/2116)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
