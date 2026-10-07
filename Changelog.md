@@ -78,3 +78,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix benchmark output parsing issue [#2090](https://github.com/ginkgo-project/ginkgo/pull/2090)
 + Fix issue when exceeding CUDA grid limit in col_reduction_2d [#2074](https://github.com/ginkgo-project/ginkgo/pull/2074)
 + Fix OMP reduction, and cpu allocator alignment [#2106](https://github.com/ginkgo-project/ginkgo/pull/2106)
++ Fix IR initial guess defaults to zero [#2120](https://github.com/ginkgo-project/ginkgo/pull/2120)
