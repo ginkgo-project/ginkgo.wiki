@@ -80,3 +80,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix issue when exceeding CUDA grid limit in col_reduction_2d [#2074](https://github.com/ginkgo-project/ginkgo/pull/2074)
 + Fix OMP reduction, and cpu allocator alignment [#2106](https://github.com/ginkgo-project/ginkgo/pull/2106)
 + Fix IR initial guess defaults to zero [#2120](https://github.com/ginkgo-project/ginkgo/pull/2120)
++ Fix issues pointed out by SonarCloud [#2123](https://github.com/ginkgo-project/ginkgo/pull/2123)
