@@ -81,3 +81,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix OMP reduction, and cpu allocator alignment [#2106](https://github.com/ginkgo-project/ginkgo/pull/2106)
 + Fix IR initial guess defaults to zero [#2120](https://github.com/ginkgo-project/ginkgo/pull/2120)
 + Fix issues pointed out by SonarCloud [#2123](https://github.com/ginkgo-project/ginkgo/pull/2123)
++ Fix multiple issues pointed by clang-tidy, sanitizers and CI. [#2137](https://github.com/ginkgo-project/ginkgo/pull/2137)
