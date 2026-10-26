@@ -67,6 +67,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add a generic generate_reuse interface to LinOpFactory [#2116](https://github.com/ginkgo-project/ginkgo/pull/2116), and support PGM [#2117](https://github.com/ginkgo-project/ginkgo/pull/2117)
 + Add non-blocking stream support for CUDA/HIP [#2119](https://github.com/ginkgo-project/ginkgo/pull/2119)
 + Add support for pool allocators (Umpire) [#2125](https://github.com/ginkgo-project/ginkgo/pull/2125)
++ Add reading of gzip-compressed matrices [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139) 
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
@@ -84,3 +85,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix IR initial guess defaults to zero [#2120](https://github.com/ginkgo-project/ginkgo/pull/2120)
 + Fix issues pointed out by SonarCloud [#2123](https://github.com/ginkgo-project/ginkgo/pull/2123)
 + Fix multiple issues pointed by clang-tidy, sanitizers and CI. [#2137](https://github.com/ginkgo-project/ginkgo/pull/2137)
++ Fix concurrent benchmark runs when reading `.mtx` files. [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139)
