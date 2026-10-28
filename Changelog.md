@@ -67,12 +67,14 @@ This file only contains the currently unreleased functionality. For the complete
 + Add a generic generate_reuse interface to LinOpFactory [#2116](https://github.com/ginkgo-project/ginkgo/pull/2116), and support PGM [#2117](https://github.com/ginkgo-project/ginkgo/pull/2117)
 + Add non-blocking stream support for CUDA/HIP [#2119](https://github.com/ginkgo-project/ginkgo/pull/2119)
 + Add support for pool allocators (Umpire) [#2125](https://github.com/ginkgo-project/ginkgo/pull/2125)
-+ Add reading of gzip-compressed matrices [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139) 
++ Add reading of gzip-compressed matrices [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139)
++ Add a config::write that enables writing of the solver config [#2132](https://github.com/ginkgo-project/ginkgo/pull/2132)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
 + `array::resize_and_reset` is now exception-safe when the allocation fails [#1963](https://github.com/ginkgo-project/ginkgo/pull/1963)
 + Improved Csr srow computations, and tuned Csr CUDA/HIP kernels [#2145](https://github.com/ginkgo-project/ginkgo/pull/2145)
++ Improved benchmarking harness (enable repetition time captures, updated reference outputs, updated benchmark variants) [#2131](https://github.com/ginkgo-project/ginkgo/pull/2131) and [#2134](https://github.com/ginkgo-project/ginkgo/pull/2134)
 
 ### Fixes
 + Fix missing `thrust/tuple.h` header in CCCL 3.3.3 [#2028](https://github.com/ginkgo-project/ginkgo/pull/2028)
