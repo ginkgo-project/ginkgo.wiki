@@ -69,6 +69,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add support for pool allocators (Umpire) [#2125](https://github.com/ginkgo-project/ginkgo/pull/2125)
 + Add reading of gzip-compressed matrices [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139)
 + Add a config::write that enables writing of the solver config [#2132](https://github.com/ginkgo-project/ginkgo/pull/2132)
++ Add support for different initial guess modes to GMRES [#2149](https://github.com/ginkgo-project/ginkgo/pull/2149)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
