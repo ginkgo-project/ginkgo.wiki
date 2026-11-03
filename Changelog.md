@@ -70,6 +70,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add reading of gzip-compressed matrices [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139)
 + Add a config::write that enables writing of the solver config [#2132](https://github.com/ginkgo-project/ginkgo/pull/2132)
 + Add support for different initial guess modes to GMRES [#2149](https://github.com/ginkgo-project/ginkgo/pull/2149)
++ Add a public workspace that a user can extract to minimize allocations, and improve application memory usage. [#2127](https://github.com/ginkgo-project/ginkgo/pull/2127), [#2128](https://github.com/ginkgo-project/ginkgo/pull/2128), [#2130](https://github.com/ginkgo-project/ginkgo/pull/2130)
 
 ### Improvements
 + Simplified interface for specifying stopping criteria that doesn't need a ValueType [#1947](https://github.com/ginkgo-project/ginkgo/pull/1947)
