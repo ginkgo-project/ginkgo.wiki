@@ -90,3 +90,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix issues pointed out by SonarCloud [#2123](https://github.com/ginkgo-project/ginkgo/pull/2123)
 + Fix multiple issues pointed by clang-tidy, sanitizers and CI. [#2137](https://github.com/ginkgo-project/ginkgo/pull/2137)
 + Fix concurrent benchmark runs when reading `.mtx` files. [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139)
++ Fix PolymorphicObject copies and remove solver and preconditioner copies. [#2159](https://github.com/ginkgo-project/ginkgo/pull/2159)
