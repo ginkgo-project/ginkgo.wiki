@@ -20,4 +20,6 @@ Contact Us
 
 If you have any questions, comments, or suggestions we would like to hear from you. Send us a message at one of the following e-mails:
 
+General email: contact@gko-project.org
 Hartwig Anzt <hanzt@icl.utk.edu>  
+Pratik Nayak <pratik.nayak@tum.de>
