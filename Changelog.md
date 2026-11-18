@@ -17,6 +17,7 @@ This file only contains the currently unreleased functionality. For the complete
 + `clone` is not longer under `PolymorphicObject`. it is moved to `Cloneable` and class can optionally inherit from `Cloneable` to support `clone`. [#2005](https://github.com/ginkgo-project/ginkgo/pull/2005)
 + Csr strategy uses enum csr::spmv_strategy now and the shared_ptr way on strategy_type is deprecated. [#2024](https://github.com/ginkgo-project/ginkgo/pull/2024)
 + No HWLOC usage in Ginkgo. `struct machine_topology (MachineTopology)`, `get_closest_pus()`,  and `get_closest_numa()` are removed [#2060](https://github.com/ginkgo-project/ginkgo/pull/2060)
++ Disable copy/move constructor/assignment for all polymorphic objects [#2136](https://github.com/ginkgo-project/ginkgo/pull/2136) [#2159](https://github.com/ginkgo-project/ginkgo/pull/2159) [#2163](https://github.com/ginkgo-project/ginkgo/pull/2163) 
 
 ### Behavior changes
 
