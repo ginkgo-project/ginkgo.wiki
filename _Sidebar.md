@@ -2,35 +2,8 @@
 
 [Changelog](./Changelog)
 
-[Tutorial: Building a Poisson Solver](./Tutorial:-Building-a-Poisson-Solver)  
-1.  [Getting Started](./Tutorial-1:-Getting-Started)
-2.  [Implement: Matrices](./Tutorial-2:-Implement:-Matrices)
-3.  [Implement: Solvers](./Tutorial-3:-Implement:-Solvers)
-4.  [Optimize: Measuring Performance](./Tutorial-4:-Optimize:-Measuring-Performance)
-5.  [Optimize: Monitoring Progress](./Tutorial-5:-Optimize:-Monitoring-Progress)
-6.  [Optimize: More Suitable Matrix Formats](./Tutorial-6:-Optimize:-More-Suitable-Matrix-Formats)
-7.  [Optimize: Using a Preconditioner](./Tutorial-7:-Optimize:-Using-a-Preconditioner)
-8.  [Optimize: Using GPUs](./Tutorial-8:-Optimize:-Using-GPUs)
-9.  [Customize: Loggers](./Tutorial-9:-Customize:-Loggers)
-10. [Customize: Stopping Criterions](./Tutorial-10:-Customize:-Stopping-Criterions)
-11. [Customize: Matrix Formats](./Tutorial-11:-Customize:-Matrix-Formats)
-12. [Customize: Solvers](./Tutorial-12:-Customize:-Solvers)
-13. [Customize: Preconditioners](./Tutorial-13:-Customize:-Preconditioners)
+[Documentation](https://gko-project.org)  
 
-[Concepts](./Ginkgo-Concepts)  
-*   [Linear Operators](./Concepts:-Linear-Operators)
-    *   [Matrices](./Concepts:-Matrices)
-    *   [Solvers](./Concepts:-Solvers)
-    *   [Preconditioners](./Concepts:-Preconditioners)
-    *   [Custom Operators](./Concepts:-Custom-Operators)
-*   [Factories](./Concepts:-Factories)
-*   [Polymorphic Objects](./Concepts:-Polymorphic-Objects)
-*   [Loggers](./Concepts:-Loggers)
-*   [Stopping Criterions](./Concepts:-Stopping-Criterions)
-*   [Executors](./Concepts:-Executors)
-
-[Documentation](https://ginkgo-project.github.io/ginkgo-generated-documentation/doc/develop)  
-
-[Contribute](./Developers-Homepage)  
+[Contribute](https://gko-project.org/user-guide/how-to/contributing/index.html)  
 
 [Known Issues](./Known-Issues)  
