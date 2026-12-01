@@ -18,6 +18,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Csr strategy uses enum csr::spmv_strategy now and the shared_ptr way on strategy_type is deprecated. [#2024](https://github.com/ginkgo-project/ginkgo/pull/2024)
 + No HWLOC usage in Ginkgo. `struct machine_topology (MachineTopology)`, `get_closest_pus()`,  and `get_closest_numa()` are removed [#2060](https://github.com/ginkgo-project/ginkgo/pull/2060)
 + Disable copy/move constructor/assignment for all polymorphic objects [#2136](https://github.com/ginkgo-project/ginkgo/pull/2136) [#2159](https://github.com/ginkgo-project/ginkgo/pull/2159) [#2163](https://github.com/ginkgo-project/ginkgo/pull/2163) 
++ `Criterion::check` returns a `stopping_indicators` struct with `all_converged` and `one_changed` instead of a `bool` and a `bool* one_changed` output parameter [#1897](https://github.com/ginkgo-project/ginkgo/pull/1897)
 
 ### Behavior changes
 
@@ -78,6 +79,7 @@ This file only contains the currently unreleased functionality. For the complete
 + `array::resize_and_reset` is now exception-safe when the allocation fails [#1963](https://github.com/ginkgo-project/ginkgo/pull/1963)
 + Improved Csr srow computations, and tuned Csr CUDA/HIP kernels [#2145](https://github.com/ginkgo-project/ginkgo/pull/2145)
 + Improved benchmarking harness (enable repetition time captures, updated reference outputs, updated benchmark variants) [#2131](https://github.com/ginkgo-project/ginkgo/pull/2131) and [#2134](https://github.com/ginkgo-project/ginkgo/pull/2134)
++ Reduce the number of copies and allocations in the residual norm stopping criterion [#1897](https://github.com/ginkgo-project/ginkgo/pull/1897), [#1898](https://github.com/ginkgo-project/ginkgo/pull/1898)
 
 ### Fixes
 + Fix missing `thrust/tuple.h` header in CCCL 3.3.3 [#2028](https://github.com/ginkgo-project/ginkgo/pull/2028)
@@ -92,3 +94,5 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix multiple issues pointed by clang-tidy, sanitizers and CI. [#2137](https://github.com/ginkgo-project/ginkgo/pull/2137)
 + Fix concurrent benchmark runs when reading `.mtx` files. [#2139](https://github.com/ginkgo-project/ginkgo/pull/2139)
 + Fix PolymorphicObject copies and remove solver and preconditioner copies. [#2159](https://github.com/ginkgo-project/ginkgo/pull/2159)
++ Fix `Stream` logger reading from non-host executors [#2178](https://github.com/ginkgo-project/ginkgo/pull/2178)
++ Fix the CUDA and HIP compile features of the Ginkgo targets [#2181](https://github.com/ginkgo-project/ginkgo/pull/2181)
