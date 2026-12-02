@@ -60,7 +60,7 @@ This file only contains the currently unreleased functionality. For the complete
 + Add support for triangular solvers with the DpcppExecutor [#2023](https://github.com/ginkgo-project/ginkgo/pull/2023)
 + Distributed Matrix can write owning matrices to mtx by assuming the col index map is the same as row's [#2053](https://github.com/ginkgo-project/ginkgo/pull/2053) 
 + Add a uniform coarsening algorithm [#2016](https://github.com/ginkgo-project/ginkgo/pull/2016)
-+ Add PMIS coarsening algorithm [#2035](https://github.com/ginkgo-project/ginkgo/pull/2035), [#2037](https://github.com/ginkgo-project/ginkgo/pull/2037), [#2104](https://github.com/ginkgo-project/ginkgo/pull/2104)
++ Add PMIS coarsening algorithm with direct, classical and ext+i interpolation strategies [#2035](https://github.com/ginkgo-project/ginkgo/pull/2035), [#2037](https://github.com/ginkgo-project/ginkgo/pull/2037), [#2104](https://github.com/ginkgo-project/ginkgo/pull/2104), [#2185](https://github.com/ginkgo-project/ginkgo/pull/2185), [#2186](https://github.com/ginkgo-project/ginkgo/pull/2186), [#2188](https://github.com/ginkgo-project/ginkgo/pull/2188)
 + Add validation to matrix [#2081](https://github.com/ginkgo-project/ginkgo/pull/2081) and solver [#2082](https://github.com/ginkgo-project/ginkgo/pull/2082)
 + Add a restart ratio parameter for GMRES [#2073](https://github.com/ginkgo-project/ginkgo/pull/2073)
 + Add a distributed SpGEMM operation  with `Matrix::multiply` [#2047](https://github.com/ginkgo-project/ginkgo/pull/2047)
