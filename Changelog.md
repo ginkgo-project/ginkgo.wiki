@@ -19,6 +19,9 @@ This file only contains the currently unreleased functionality. For the complete
 + No HWLOC usage in Ginkgo. `struct machine_topology (MachineTopology)`, `get_closest_pus()`,  and `get_closest_numa()` are removed [#2060](https://github.com/ginkgo-project/ginkgo/pull/2060)
 + Disable copy/move constructor/assignment for all polymorphic objects [#2136](https://github.com/ginkgo-project/ginkgo/pull/2136) [#2159](https://github.com/ginkgo-project/ginkgo/pull/2159) [#2163](https://github.com/ginkgo-project/ginkgo/pull/2163) 
 + `Criterion::check` returns a `stopping_indicators` struct with `all_converged` and `one_changed` instead of a `bool` and a `bool* one_changed` output parameter [#1897](https://github.com/ginkgo-project/ginkgo/pull/1897)
++ ParICT parameter `lt_strategy` is now called `lh_strategy` [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
++ SYCL executor class `DpcppExecutor` is now called `SyclExectuor` [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
++ Distributed `Partition` is now called `partition` and is no longer polymorphic [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
 
 ### Behavior changes
 
