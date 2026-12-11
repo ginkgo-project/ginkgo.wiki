@@ -22,6 +22,7 @@ This file only contains the currently unreleased functionality. For the complete
 + ParICT parameter `lt_strategy` is now called `lh_strategy` [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
 + SYCL executor class `DpcppExecutor` is now called `SyclExectuor` [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
 + Distributed `Partition` is now called `partition` and is no longer polymorphic [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
++ `Sellp` no longer stores the slice lengths: `get_slice_lengths()` and `get_const_slice_lengths()` are removed, and the slice sets are `int64` instead of `size_type` [#2233](https://github.com/ginkgo-project/ginkgo/pull/2233)
 
 ### Behavior changes
 
@@ -99,3 +100,4 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix PolymorphicObject copies and remove solver and preconditioner copies. [#2159](https://github.com/ginkgo-project/ginkgo/pull/2159)
 + Fix `Stream` logger reading from non-host executors [#2178](https://github.com/ginkgo-project/ginkgo/pull/2178)
 + Fix the CUDA and HIP compile features of the Ginkgo targets [#2181](https://github.com/ginkgo-project/ginkgo/pull/2181)
++ Fix compiling the SYCL batch multi-vector kernels on Windows [#2233](https://github.com/ginkgo-project/ginkgo/pull/2233)
