@@ -23,6 +23,7 @@ This file only contains the currently unreleased functionality. For the complete
 + SYCL executor class `DpcppExecutor` is now called `SyclExectuor` [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
 + Distributed `Partition` is now called `partition` and is no longer polymorphic [#2219](https://github.com/ginkgo-project/ginkgo/pull/2219)
 + `Sellp` no longer stores the slice lengths: `get_slice_lengths()` and `get_const_slice_lengths()` are removed, and the slice sets are `int64` instead of `size_type` [#2233](https://github.com/ginkgo-project/ginkgo/pull/2233)
++ All previously deprecated interfaces and CMake options are removed, see [Interface Change 2.0](https://github.com/ginkgo-project/ginkgo/blob/develop/INTERFACE_CHANGE.2.md) for the replacements [#2222](https://github.com/ginkgo-project/ginkgo/pull/2222)
 
 ### Behavior changes
 
@@ -101,3 +102,5 @@ This file only contains the currently unreleased functionality. For the complete
 + Fix `Stream` logger reading from non-host executors [#2178](https://github.com/ginkgo-project/ginkgo/pull/2178)
 + Fix the CUDA and HIP compile features of the Ginkgo targets [#2181](https://github.com/ginkgo-project/ginkgo/pull/2181)
 + Fix compiling the SYCL batch multi-vector kernels on Windows [#2233](https://github.com/ginkgo-project/ginkgo/pull/2233)
++ Fix wrong results of the merge path CSR SpMV on NVIDIA Blackwell GPUs [#2156](https://github.com/ginkgo-project/ginkgo/pull/2156)
++ Fix missing synchronization in the CUDA and HIP Cholesky factorization, SpGEMM reuse and CSR lookup kernels [#2221](https://github.com/ginkgo-project/ginkgo/pull/2221)
